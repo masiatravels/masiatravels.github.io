@@ -256,12 +256,12 @@ const Q = {
   title: "יוון · אתונה — 3 לילות בלב העיר",
   chips: ["👫 זוג · 2 נוסעים", "🌙 3 לילות", "📅 9–12.12.2026"],
   whatsapp: "972552991289",
-  validUntil: "13.11.2026",
+  validUntil: "בכפוף לזמינות",
   optionsTitle: "המחיר",
   options: [
     { tag: "חבילה עם טרולי", meta: "3 לילות · 9.12.2026–12.12.2026", pp: 2369 }
   ],
-  optionsNote: "המחיר כולל טיסות ישירות הלוך וחזור, טרולי לכל נוסע ו־3 לילות במלון 4 כוכבים בחדר זוגי עם ארוחת בוקר.",
+  optionsNote: "המחיר כולל טיסות ישירות הלוך וחזור, טרולי לכל נוסע ו־3 לילות במלון 4 כוכבים בחדר זוגי עם ארוחת בוקר.<br>🛡️ ביטול כרטיסי הטיסה ללא עלות במקרה של מלחמה",
   flightsIntro: "טיסות ישירות עם ארקיע — כשעתיים לכל כיוון, בלי עצירות.",
   legs: [
     { badge: "הלוך", date: "9.12.2026", time: "17:55", from: "תל אביב", to: "אתונה", airline: "ארקיע", info: "טיסה ישירה · כשעתיים" },
@@ -302,7 +302,7 @@ if (Q.hero) $("heroImg").src = "img/" + Q.hero; else document.querySelector(".he
 $("title").textContent = Q.title;
 $("chips").innerHTML = Q.chips.map(c => `<span class="chip">${esc(c)}</span>`).join("");
 $("optsTitle").textContent = Q.optionsTitle;
-$("optsNote").innerHTML = esc(Q.optionsNote);
+$("optsNote").innerHTML = Q.optionsNote;
 if (Q.options.length < 2) $("optsSub").remove();
 $("opts").innerHTML = Q.options.map((o,i) => `
   <label class="opt${i===0?' on':''}" data-i="${i}">
