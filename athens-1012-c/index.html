@@ -262,12 +262,12 @@ const Q = {
   title: "יוון · אתונה — 3 לילות על כיכר אומוניה",
   chips: ["👫 זוג · 2 נוסעים", "🌙 3 לילות", "📅 10–13.12.2026"],
   whatsapp: "972552991289",
-  validUntil: "בכפוף לזמינות",
+  validUntil: "המחיר בתוקף להיום בלבד, 29.11.2026",
   optionsTitle: "המחיר",
   options: [
     { tag: "חבילה עם טרולי", meta: "3 לילות · 10.12.2026–13.12.2026", pp: 2590 }
   ],
-  optionsNote: "המחיר כולל טיסות ישירות הלוך וחזור עם בלובירד, טרולי לכל נוסע ו־3 לילות במלון 4 כוכבים עם ארוחת בוקר. 🧳 מזוודה: תוספת ₪250 לנוסע. ✅ ביטול חינם עד 1.12.2026. 🛡️ ביטול כרטיסי הטיסה ללא עלות במקרה של מלחמה.",
+  optionsNote: "המחיר כולל טיסות ישירות הלוך וחזור, טרולי לכל נוסע ו־3 לילות במלון 4 כוכבים עם ארוחת בוקר.<br>🧳 מזוודה: תוספת ₪250 לנוסע<br>✅ <b>ביטול חינם עד 1.12</b><br>⏰ <b>המחיר בתוקף להיום בלבד</b> — מחר המחיר צפוי לעלות בגלל עליית מחירי הטיסות.<br>🛡️ ביטול כרטיסי הטיסה ללא עלות במקרה של מלחמה",
   flightsIntro: "טיסות ישירות עם בלובירד — כשעתיים לכל כיוון. נוחתים באתונה אחר הצהריים, וחוזרים רק בערב — כך שגם היום האחרון מלא — כך שגם היום האחרון מלא.",
   legs: [
     { badge: "הלוך", date: "יום ה׳ 10.12.2026", time: "14:30", from: "תל אביב", to: "אתונה", airline: "בלובירד", info: "טיסה ישירה · נחיתה 16:40 · 2:10 שעות" },
@@ -310,7 +310,7 @@ if (Q.hero) $("heroImg").src = "img/" + Q.hero; else document.querySelector(".he
 $("title").textContent = Q.title;
 $("chips").innerHTML = Q.chips.map(c => `<span class="chip">${esc(c)}</span>`).join("");
 $("optsTitle").textContent = Q.optionsTitle;
-$("optsNote").innerHTML = esc(Q.optionsNote);
+$("optsNote").innerHTML = Q.optionsNote;
 if (Q.options.length < 2) $("optsSub").remove();
 $("opts").innerHTML = Q.options.map((o,i) => `
   <label class="opt${i===0?' on':''}" data-i="${i}">
