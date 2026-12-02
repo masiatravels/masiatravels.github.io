@@ -7,7 +7,7 @@
 <link rel="icon" href="img/logo.png">
 <meta property="og:site_name" content="Masia Global Journeys">
 <meta property="og:title" content="אתונה בחג 🎄 המדריך האישי שלכן | Masia">
-<meta property="og:description" content="מסלול יום־יום, קניות ומסעדות (כולל כשרות) · 10–14.12.2026">
+<meta property="og:description" content="מסלול יום־יום, אזורי קניות ומסעדות מומלצות · 10–14.12.2026">
 <meta property="og:image" content="https://masiatravels.github.io/athens-guide-1012/img/og.jpg">
 <meta property="og:url" content="https://masiatravels.github.io/athens-guide-1012/">
 <meta property="og:type" content="website">
@@ -180,228 +180,157 @@ footer p{max-width:560px;margin:4px auto;opacity:.85}
 .lb button{position:absolute;top:14px;left:14px;width:42px;height:42px;border-radius:50%;border:0;background:#fff;font-size:20px;cursor:pointer}
 @media(min-width:700px){.gal figure{flex-basis:62%}.opts{grid-template-columns:1fr 1fr}}
 
-.sell{margin-top:18px;border-radius:22px;padding:22px 18px;background:linear-gradient(135deg,#16213e,#22305a);border:1.5px solid #b8975f;color:#fff;text-align:center;position:relative;box-shadow:var(--shadow)}
+.eyebrow{letter-spacing:.04em}
+.toc{display:flex;gap:8px;justify-content:center;margin-top:14px;flex-wrap:wrap}
+.toc a{background:var(--card);border:1px solid var(--line);border-radius:99px;padding:7px 14px;font:600 14px var(--head);color:var(--ink);text-decoration:none}
+.sell{margin-top:16px;border-radius:22px;padding:20px 16px;background:linear-gradient(135deg,#16213e,#22305a);border:1.5px solid #b8975f;color:#fff;text-align:center;position:relative;box-shadow:var(--shadow)}
 .sell::before{content:"";position:absolute;inset:7px;border:1px dashed rgba(184,151,95,.55);border-radius:16px;pointer-events:none}
-.sell .stars3{font-size:12px;letter-spacing:3px;color:#e9d3a6}
-.sell .s-title{font:800 22px var(--head);margin:6px 0 4px}
-.sell .s-sub{color:#f1e4c8;font-size:14.5px;margin-bottom:14px}
+.stars3{font-size:12px;letter-spacing:3px;color:#e9d3a6}
+.s-title{font:800 22px var(--head);margin:6px 0 2px}
+.s-sub{color:#f1e4c8;font-size:14.5px;margin-bottom:14px}
 .s-grid{display:grid;grid-template-columns:1fr 1fr;gap:9px}
 .s-grid div{background:rgba(255,255,255,.07);border-radius:14px;padding:10px 8px;font-size:13px;line-height:1.35;color:#e8e2d4}
 .s-grid span{display:block;font-size:20px}
 .s-grid b{display:block;color:#d9b97c;font:800 17px var(--head);margin:2px 0}
-.s-foot{margin-top:14px;color:#d9b97c;font-weight:700;font-size:14.5px}
-.day{border:1px solid var(--line);border-radius:18px;padding:14px 14px 6px;margin-top:14px;background:var(--soft)}
-.day-h{display:flex;align-items:center;flex-wrap:wrap;gap:8px 10px;margin-bottom:4px}
-.d-badge{background:var(--dark);color:#fff;font:700 13px var(--head);padding:4px 12px;border-radius:99px}
-.day-h b{font:800 17px var(--head);color:var(--ink)}
-.day-h i{font-style:normal;color:var(--accent);font-weight:700;font-size:14.5px}
-.day .tl-row::before{background:var(--soft)}
-.tl-t b{color:var(--ink)}
-.k{display:block;margin-top:3px;font-size:13.5px;color:#1e7a46;font-weight:600}
-.shops,.rest{display:grid;grid-template-columns:1fr;gap:10px}
-.shops div,.rest div{background:var(--soft);border-radius:14px;padding:12px 14px;font-size:14.5px;line-height:1.5}
-.shops b,.rest b{display:block;font:700 16px var(--head);color:var(--ink);margin-bottom:2px}
-.rest div{border-right:4px solid #2e9e5b}
-.rest .tag{display:table;font-size:12px;font-weight:700;color:#1e7a46;background:#e3f4ea;border-radius:99px;padding:2px 10px;margin-bottom:5px}
-h3.sub{font-size:17px;margin:16px 0 0}
-@media(min-width:700px){.shops,.rest{grid-template-columns:1fr 1fr}.shops .wide{grid-column:1/-1}}
-.eyebrow{letter-spacing:.04em}</style>
+.rows{display:grid;gap:8px;margin-bottom:14px}
+.rows div{display:grid;grid-template-columns:58px 1fr;column-gap:10px;align-items:center;background:var(--soft);border-radius:14px;padding:10px 12px;font-size:14px;color:var(--muted)}
+.rows .badge{grid-row:span 2;text-align:center;padding:5px 0}
+.rows .badge.gold{background:var(--accent)}
+.rows b{color:var(--ink);font:700 15.5px var(--head)}
+section{scroll-margin-top:12px}
+.day{border:1px solid var(--line);border-radius:18px;margin-top:12px;overflow:hidden}
+.day-h{display:flex;align-items:center;gap:12px;background:var(--soft);padding:12px 14px;border-bottom:1px solid var(--line)}
+.d-num{width:34px;height:34px;border-radius:50%;background:var(--dark);color:#fff;display:grid;place-items:center;font:800 16px var(--head);flex:none}
+.day-h b{display:block;font:800 16.5px var(--head);color:var(--ink);line-height:1.2}
+.day-h i{font-style:normal;color:var(--accent);font-weight:700;font-size:14px}
+.day dl{display:grid;grid-template-columns:62px 1fr;margin:0;padding:6px 14px 10px}
+.day dt{font:700 13.5px var(--head);color:var(--accent);padding:8px 0}
+.day dd{margin:0;padding:8px 0;font-size:15px;border-bottom:1px dashed var(--line)}
+.day dt{border-bottom:1px dashed var(--line)}
+.day dl dt:last-of-type,.day dl dd:last-of-type{border-bottom:0}
+.day a,.kosher a{color:var(--ink);font-weight:700;text-decoration:none;border-bottom:2px solid var(--accent-soft)}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.tile{display:flex;flex-direction:column;background:var(--soft);border-radius:16px;padding:12px;text-decoration:none;color:var(--text);border:1px solid transparent}
+.tile:hover,.item:hover{border-color:var(--accent)}
+.tile .e{font-size:22px}
+.tile b{font:700 15.5px var(--head);color:var(--ink);margin:2px 0}
+.tile .d{font-size:13.5px;line-height:1.4;flex:1}
+.go{display:inline-flex;align-items:center;gap:3px;font-size:12.5px;font-weight:700;color:var(--accent);margin-top:6px}
+h3.sub{font-size:16px;margin:18px 0 8px;color:var(--accent)}
+.list{display:grid;gap:8px}
+.item{display:flex;align-items:center;gap:10px;background:var(--soft);border-radius:14px;padding:10px 12px;text-decoration:none;border:1px solid transparent}
+.item div{flex:1;min-width:0}
+.item b{display:block;font:700 15.5px var(--head);color:var(--ink)}
+.item div span{font-size:13.5px;color:var(--muted)}
+.item em{font-style:normal;font-size:12px;font-weight:600;color:var(--ink);background:var(--accent-soft);border-radius:99px;padding:3px 9px;white-space:nowrap}
+.item .go{margin:0;width:30px;height:30px;border-radius:50%;background:var(--card);justify-content:center}
+.kosher{margin-top:16px;padding-top:12px;border-top:1px dashed var(--line);font-size:14px;color:var(--muted)}
+.tips{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.tips div{background:var(--soft);border-radius:14px;padding:12px;font-size:13.5px;line-height:1.45}
+.tips div>span:first-child{font-size:20px;display:block}
+.tips b{display:block;font:700 15px var(--head);color:var(--ink)}
+@media(min-width:700px){.grid{grid-template-columns:repeat(4,1fr)}.list{grid-template-columns:1fr 1fr}}
+</style>
 </head>
 <body>
 <div class="wrap">
-  <header><img src="img/logo.png" alt="Masia Global Journeys"></header>
-
-  <div class="hero">
-    <img src="img/hero.jpg" alt="גג המלון עם ג׳קוזי ונוף לאתונה">
-    <div class="over">
-      <div class="eyebrow">המדריך האישי שלכן</div>
-      <h1>אתונה בחג 🎄 קניות, אוכל ומסלול יום־יום</h1>
-      <div class="chips">
-        <span class="chip">👭 2 נוסעות</span>
-        <span class="chip">🌙 4 לילות</span>
-        <span class="chip">📅 <span class="ltr" dir="ltr">10.12–14.12.2026</span></span>
-      </div>
-    </div>
-  </div>
-
-  <div class="sell">
-    <div class="stars3">✦ ✦ ✦</div>
-    <div class="s-title">🎄 למה אתונה בדיוק עכשיו?</div>
-    <div class="s-sub">אתם מגיעות בשיא החגיגה: העיר מוארת, החנויות בשעות חג ויש חנוכה באוויר</div>
-    <div class="s-grid">
-      <div><span>🌟</span><b>עץ ענק</b>בכיכר סינטגמה ו־21 ק״מ של אורות</div>
-      <div><span>🛍️</span><b>עד 21:00</b>שעות קניות חגיגיות בחמישי ובשישי</div>
-      <div><span>🕎</span><b>נר 7 ו־8</b>של חנוכה בזמן שאתן באתונה</div>
-      <div><span>☀️</span><b><span class="ltr" dir="ltr">10–16°</span></b>מזג אוויר נעים לטיולים</div>
-    </div>
-    <div class="s-foot">✨ סוף שבוע של אורות, קניות ואוכל טוב ✨</div>
-  </div>
-
-  <section class="card">
-    <h2 class="sec-title">הטיסות וההעברות</h2>
-    <div class="leg">
-      <div class="leg-top"><span class="badge">הלוך</span><span class="leg-when">חמישי <span class="ltr" dir="ltr">10.12</span> · נחיתה באתונה 10:10</span></div>
-      <div class="leg-info">העברה פרטית משדה התעופה עד המלון כבר סגורה · כ־40 דקות נסיעה</div>
-    </div>
-    <div class="leg">
-      <div class="leg-top"><span class="badge">חזור</span><span class="leg-when">שני <span class="ltr" dir="ltr">14.12</span> · המראה 11:10</span></div>
-      <div class="leg-info">העברה פרטית מהמלון לשדה התעופה כבר סגורה</div>
-    </div>
-  </section>
-
-  <section class="card">
-    <h2 class="sec-title">המלון שלכן · אומוניה</h2>
-    <div class="h-meta"><span class="stars">★★★★</span><span>4 כוכבים · בלב אתונה</span><span>4 לילות</span></div>
-    <div class="gal">
-      <figure><img loading="lazy" src="img/hero.jpg" alt="ג׳קוזי על הגג"><figcaption>ג׳קוזי על הגג עם נוף לעיר</figcaption></figure>
-      <figure><img loading="lazy" src="img/rooftop_bar.jpg" alt="בר הגג"><figcaption>בר הגג בשקיעה</figcaption></figure>
-    </div>
-    <div class="dots"><i></i><i></i></div>
-    <div class="near">
-      <div><b>2 דק׳</b>הליכה למטרו אומוניה</div>
-      <div><b>15 דק׳</b>לרחוב ארמו ולסינטגמה</div>
-      <div><b>10 דק׳</b>לשוק המרכזי ולפסירי</div>
-      <div><b>גג</b>ג׳קוזי, בר ונוף לעיר</div>
-    </div>
-  </section>
-
-  <section class="card">
-    <h2 class="sec-title">מסלול יום־יום</h2>
-    <p class="sec-sub">בקצב נינוח: מוניות בין השכונות, מנוחה במלון בצהריים, וארוחות במקומות שנוח לשבת בהם. ליד כל ארוחה מופיעה גם אפשרות כשרה 🟢</p>
-
-    <div class="day">
-      <div class="day-h"><span class="d-badge">יום 1</span><b>חמישי <span class="ltr" dir="ltr">10.12</span></b><i>נחיתה, אורות וחנוכה</i></div>
-      <div class="tl">
-        <div class="tl-row"><div class="tl-d">10:10</div><div class="tl-t">נחיתה והעברה פרטית למלון</div></div>
-        <div class="tl-row"><div class="tl-d">12:30</div><div class="tl-t">צהריים ב־<b>Ta Karamanlidika tou Fani</b>: מעדנייה־טברנה עם מזטים, 7 דקות הליכה <span class="k">🟢 כשר: Gostijo בפסירי</span></div></div>
-        <div class="tl-row"><div class="tl-d">15:00</div><div class="tl-t">צ׳ק־אין ומנוחה. שווה לעלות לגג לראות את הנוף</div></div>
-        <div class="tl-row"><div class="tl-d">17:30</div><div class="tl-t">מונית לכיכר סינטגמה: עץ החג, האורות ושער ״מפצח האגוזים״ ברחוב ארמו. קניות רגועות בארמו ובכלבו Attica, שפתוחים עד 21:00 🎉</div></div>
-        <div class="tl-row"><div class="tl-d">20:30</div><div class="tl-t">ארוחת ערב ב־<b>Tudor Hall</b>, ממש על הכיכר, עם נוף לאקרופוליס <span class="k">🟢 כשר: Gostijo (הזמנה אחרונה 21:00)</span></div></div>
-        <div class="tl-row"><div class="tl-d">🕎</div><div class="tl-t">הנר השביעי של חנוכה</div></div>
-      </div>
-    </div>
-
-    <div class="day">
-      <div class="day-h"><span class="d-badge">יום 2</span><b>שישי <span class="ltr" dir="ltr">11.12</span></b><i>אקרופוליס וקולונאקי</i></div>
-      <div class="tl">
-        <div class="tl-row"><div class="tl-d">09:00</div><div class="tl-t">מונית עד הכניסה לאקרופוליס (כדאי להזמין כרטיסים עם שעת כניסה מראש). מי שמתקשה בעלייה יכולה לבקש בכניסה את המעלית</div></div>
-        <div class="tl-row"><div class="tl-d">11:00</div><div class="tl-t">מוזיאון האקרופוליס: שטוח, נוח ומרהיב</div></div>
-        <div class="tl-row"><div class="tl-d">13:00</div><div class="tl-t">צהריים במרפסת של מסעדת המוזיאון עם נוף לפרתנון <span class="k">🟢 כשר: מהמכולת הכשרה בבית חב״ד</span></div></div>
-        <div class="tl-row"><div class="tl-d">14:30</div><div class="tl-t">מנוחה במלון</div></div>
-        <div class="tl-row"><div class="tl-d">17:00</div><div class="tl-t">קולונאקי: בוטיקים, מעצבים יווניים ובתי קפה. הכול פתוח עד 21:00 🎉</div></div>
-        <div class="tl-row"><div class="tl-d">20:00</div><div class="tl-t">ארוחת ערב ב־<b>Simul</b> או ב־<b>Iodio</b> בקולונאקי <span class="k">🟢 כשר: סעודת ליל שבת בבית חב״ד (בהזמנה מראש)</span></div></div>
-        <div class="tl-row"><div class="tl-d">🕎</div><div class="tl-t">הנר השמיני והאחרון של חנוכה</div></div>
-      </div>
-    </div>
-
-    <div class="day">
-      <div class="day-h"><span class="d-badge">יום 3</span><b>שבת <span class="ltr" dir="ltr">12.12</span></b><i>בוקר הקניות הגדול</i></div>
-      <div class="tl">
-        <div class="tl-row"><div class="tl-d">09:30</div><div class="tl-t">ארוחת בוקר יוונית ב־<b>Stani</b>: יוגורט עם דבש ופודינג אורז, 3 דקות מהמלון</div></div>
-        <div class="tl-row"><div class="tl-d">10:30</div><div class="tl-t">מונית לסינטגמה, ומשם רחוב ארמו בירידה הנוחה לכיוון מונסטירקי: רשתות האופנה, Hondos Center וקוסמטיקה יוונית</div></div>
-        <div class="tl-row"><div class="tl-d">13:30</div><div class="tl-t">צהריים בישיבה נוחה ב־<b>Ateno</b> במונסטירקי <span class="k">🟢 כשר: סעודת שבת בבית חב״ד (בהזמנה מראש)</span></div></div>
-        <div class="tl-row"><div class="tl-d">15:00</div><div class="tl-t">מזכרות בסמטת Pandrossou שבפלאקה, ומונית חזרה למנוחה</div></div>
-        <div class="tl-row"><div class="tl-d">18:00</div><div class="tl-t">אופציונלי: כפר חג המולד המואר בפדיון טו ארֵאוס, תחנה אחת במטרו</div></div>
-        <div class="tl-row"><div class="tl-d">20:30</div><div class="tl-t">ערב עם מוזיקה יוונית חיה ב־<b>Klimataria</b>, או ערב שקט ומפנק ב־<b>Aleria</b></div></div>
-      </div>
-    </div>
-
-    <div class="day">
-      <div class="day-h"><span class="d-badge">יום 4</span><b>ראשון <span class="ltr" dir="ltr">13.12</span></b><i>יום האאוטלט</i></div>
-      <div class="tl">
-        <div class="tl-row"><div class="tl-d">בוקר</div><div class="tl-t">בוקר חופשי ונינוח במלון</div></div>
-        <div class="tl-row"><div class="tl-d">11:00</div><div class="tl-t">נהג או מונית ל־<b>McArthurGlen Designer Outlet</b> (כ־<span class="ltr" dir="ltr">35–40</span> דקות): מעל 100 מותגים בהנחות של <span class="ltr" dir="ltr">30%–70%</span>. המתחם פתוח ושטוח, עם ספסלים ובתי קפה</div></div>
-        <div class="tl-row"><div class="tl-d">16:00</div><div class="tl-t">חזרה למלון, מנוחה ואריזה (להשאיר מקום במזוודה 😉)</div></div>
-        <div class="tl-row"><div class="tl-d">20:00</div><div class="tl-t">ארוחת פרידה עם נוף לאקרופוליס המוארת ב־<b>Sense</b> או ב־<b>Tudor Hall</b>, ועולים אליהן במעלית <span class="k">🟢 כשר: Gostijo</span></div></div>
-      </div>
-    </div>
-
-    <div class="day">
-      <div class="day-h"><span class="d-badge">יום 5</span><b>שני <span class="ltr" dir="ltr">14.12</span></b><i>טסות הביתה</i></div>
-      <div class="tl">
-        <div class="tl-row"><div class="tl-d">בוקר</div><div class="tl-t">ארוחת בוקר מוקדמת ואיסוף מהמלון לפי שעת ההעברה. מי שביקשה החזר מע״מ (Tax Free) עוברת במכס לפני הצ׳ק־אין</div></div>
-        <div class="tl-row"><div class="tl-d">11:10</div><div class="tl-t">המראה הביתה ✈️</div></div>
-      </div>
-    </div>
-  </section>
-
-  <section class="card">
-    <h2 class="sec-title">איפה עושים קניות</h2>
-    <p class="sec-sub">ההמלצות שלנו, לפי סוג הקנייה</p>
-    <div class="shops">
-      <div><b>👗 רחוב ארמו</b>המדרחוב המרכזי, מסינטגמה ועד מונסטירקי: Zara, Mango, H&amp;M, Sephora ועוד. בחג הוא מקושט ומואר</div>
-      <div><b>🏬 כלבו Attica</b>ליד סינטגמה. כל המותגים, קוסמטיקה, הנעלה ואקססוריז תחת קורת גג אחת, עם בית קפה</div>
-      <div><b>💎 קולונאקי</b>מותגי יוקרה ברחוב Voukourestiou, ובוטיקים של מעצבים יווניים ברחובות Tsakalof ו־Skoufa</div>
-      <div><b>🏺 פלאקה ומונסטירקי</b>סנדלי עור בעבודת יד, תכשיטים, כלי עץ זית, סבונים ושמן זית</div>
-      <div><b>🧴 קוסמטיקה יוונית</b>Korres, Apivita ו־Frezyderm במחירים מצוינים, בבתי המרקחת וב־Hondos Center באומוניה, ממש ליד המלון</div>
-      <div><b>🍯 מתנות טעימות</b>השוק המרכזי ורחוב Evripidou: דבש, תבלינים, זיתים ופיסטוקים מאגינה. ב־Mastiha Shop תמצאו מתנות מסטיק עטופות יפה</div>
-      <div class="wide"><b>🏷️ McArthurGlen Designer Outlet</b>ההנחות הכי גדולות בעיר: <span class="ltr" dir="ltr">30%–70%</span> על מעל 100 מותגים. מומלץ ביום ראשון</div>
-    </div>
-    <div class="bag">💶 <b>החזר מע״מ (Tax Free):</b> כתיירות אתן זכאיות להחזר של המע״מ היווני (24%) על קנייה של יותר מ־50€ בקבלה אחת, בחנויות שמשתתפות בתוכנית. מבקשים בקופה טופס Tax Free, מציגים דרכון ומחתימים במכס בשדה לפני הצ׳ק־אין</div>
-  </section>
-
-  <section class="card">
-    <h2 class="sec-title">מסעדות כשרות 🟢</h2>
-    <p class="sec-sub">כל האפשרויות הכשרות נמצאות בבניין בית חב״ד, ברחוב Aisopou 10 בפסירי, כ־10 דקות מהמלון</p>
-    <div class="rest">
-      <div><b>Gostijo · בשרי</b><span class="tag">גלאט כשר מהדרין</span>מטבח ספרדי־יווני: מוסקה, סובלקי, פשטידת בשר ועוד. פתוח ראשון עד חמישי <span class="ltr" dir="ltr">13:30–21:30</span> (הזמנה אחרונה 21:00)</div>
-      <div><b>Parakalo · חלבי</b><span class="tag">גלאט כשר</span>קפה־ביסטרו ליד בית חב״ד: קפה ומאפים, ארוחות בוקר עשירות, פסטות ופיצות</div>
-      <div><b>ארוחות שבת · בית חב״ד</b><span class="tag">בהזמנה מראש בלבד</span>סעודת ליל שבת (11.12) וארוחת צהריים בשבת (12.12)</div>
-      <div><b>מכולת כשרה ומשלוחים</b><span class="tag">חב״ד אתונה</span>מכולת עם מוצרים כשרים וישראליים, ואפשרות להזמין ארוחות כשרות עד המלון</div>
-    </div>
-  </section>
-
-  <section class="card">
-    <h2 class="sec-title">מסעדות מומלצות</h2>
-    <p class="sec-sub">המקומות האהובים עלינו, לא כשרים</p>
-    <h3 class="sub">🌅 עם נוף לאקרופוליס</h3>
-    <ul class="dots-list">
-      <li><b>Tudor Hall</b> (סינטגמה): מטבח יווני עכשווי בקומה השביעית, עם מרפסת מול האקרופוליס</li>
-      <li><b>Sense</b> (מקריאני): תפריטי טעימות עם שקיעה מול האקרופוליס</li>
-      <li><b>Kuzina</b> (תיסיו): יווני מודרני עם גג ונוף</li>
-      <li><b>A for Athens</b> (מונסטירקי): בר גג לקוקטייל מול האקרופוליס המוארת</li>
-    </ul>
-    <h3 class="sub">🍷 שף ושמות חמים</h3>
-    <ul class="dots-list">
-      <li><b>Ateno</b> (מונסטירקי): מתכונים יווניים נוסטלגיים בגרסה מחודשת</li>
-      <li><b>Simul</b> / <b>Iodio</b> (קולונאקי): מנות שיתוף יצירתיות / מטבח ים מודרני</li>
-      <li><b>Aleria</b> (מטאקסורגיו, קרוב למלון): תפריטי טעימות בבית ניאו־קלאסי משוחזר</li>
-      <li><b>Makris</b> (תיסיו): כוכב מישלן ותפריט שמבוסס על הגינות של המסעדה</li>
-    </ul>
-    <h3 class="sub">🥙 יווני אמיתי ומתוקים</h3>
-    <ul class="dots-list">
-      <li><b>Ta Karamanlidika tou Fani</b> (ליד השוק): מעדנייה־טברנה עם מזטים</li>
-      <li><b>Klimataria</b> (פסירי): טברנה עם מוזיקה יוונית חיה</li>
-      <li><b>Kostas</b> (כיכר Agia Irini): הסובלקי המפורסם של העיר, בצהריים</li>
-      <li><b>Stani</b> (ליד המלון): חלבייה ותיקה עם יוגורט ודבש לארוחת בוקר</li>
-      <li><b>Lukumades</b> (רחוב Aiolou): לוקומדס, סופגניות יווניות עם דבש. מושלם לחנוכה 🕎</li>
-    </ul>
-    <p class="note">לארוחות הערב כדאי להזמין שולחן מראש, במיוחד בשישי ובשבת. אפשר לבקש שולחן בקומת הקרקע או ליד המעלית.</p>
-  </section>
-
-  <section class="card">
-    <h2 class="sec-title">טיפים לדרך</h2>
-    <ul class="dots-list">
-      <li><b>מזג אוויר:</b> <span class="ltr" dir="ltr">10–16 מעלות</span>, ולפעמים גשם. כדאי להביא מעיל קל, מטרייה ונעליים נוחות, כי השיש בפלאקה ובאקרופוליס מחליק כשרטוב</li>
-      <li><b>מוניות:</b> באפליקציות FreeNow או Uber, או שתבקשו מהקבלה במלון. נסיעה בתוך המרכז עולה בערך <span class="ltr" dir="ltr">5–10€</span></li>
-      <li><b>תשלום:</b> כרטיס אשראי מתקבל כמעט בכל מקום. כדאי שיהיה גם קצת מזומן לשוק. טיפ מקובל: <span class="ltr" dir="ltr">5%–10%</span></li>
-      <li><b>בערב:</b> מומלץ לחזור למלון במונית</li>
-    </ul>
-  </section>
-
-  <a class="cta" id="cta" target="_blank" rel="noopener" href="https://wa.me/972552991289?text=%D7%94%D7%99%D7%99%20Masia%20%F0%9F%91%8B%20%D7%99%D7%A9%20%D7%9C%D7%99%20%D7%A9%D7%90%D7%9C%D7%94%20%D7%A2%D7%9C%20%D7%94%D7%98%D7%99%D7%95%D7%9C%20%D7%91%D7%90%D7%AA%D7%95%D7%A0%D7%94"><svg viewBox="0 0 24 24" fill="#fff"><path d="M17.5 14.4c-.3-.1-1.8-.9-2-1-.3-.1-.5-.1-.7.1-.2.3-.8 1-.9 1.2-.2.2-.3.2-.6.1-.3-.1-1.3-.5-2.4-1.5-.9-.8-1.5-1.8-1.7-2.1-.2-.3 0-.5.1-.6l.4-.5c.2-.2.2-.3.3-.5.1-.2 0-.4 0-.5l-.9-2.2c-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.5s1.1 2.9 1.2 3.1c.1.2 2.1 3.2 5.1 4.5.7.3 1.3.5 1.7.6.7.2 1.4.2 1.9.1.6-.1 1.8-.7 2-1.4.2-.7.2-1.3.2-1.4-.1-.2-.3-.3-.6-.4zM12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2z"/></svg><span>שאלה בזמן הטיול? כתבו לנו</span></a>
-  <p class="phone">אנחנו זמינים בוואטסאפ · <span>+972552991289</span></p>
-  <p class="valid">נסיעה מהנה וחג שמח! 🎄🕎</p>
+<header><img src="img/logo.png" alt="Masia Global Journeys"></header>
+<div class="hero"><img src="img/hero.jpg" alt="">
+ <div class="over"><div class="eyebrow">המדריך האישי שלכן</div>
+ <h1>אתונה בחג 🎄</h1>
+ <div class="chips"><span class="chip">👭 2 נוסעות</span><span class="chip">🌙 4 לילות</span><span class="chip">📅 <span class="ltr" dir="ltr">10.12–14.12.2026</span></span></div></div></div>
+<nav class="toc"><a href="#plan">🗓️ מסלול</a><a href="#shop">🛍️ קניות</a><a href="#food">🍽️ מסעדות</a><a href="#tips">💡 טיפים</a></nav>
+<div class="sell"><div class="stars3">✦ ✦ ✦</div>
+ <div class="s-title">🎄 אתונה בשיא החגיגה</div>
+ <div class="s-sub">העיר מוארת והחנויות פתוחות בשעות חגיגיות</div>
+ <div class="s-grid">
+  <div><span>🌟</span><b>עץ ענק</b>בכיכר סינטגמה</div>
+  <div><span>🛍️</span><b>עד 21:00</b>קניות בחמישי ובשישי</div>
+  <div><span>🗓️</span><b>גם בראשון</b>פתיחה חגיגית מיוחדת</div>
+  <div><span>☀️</span><b><span class="ltr" dir="ltr">10–16°</span></b>נעים לטיולים</div></div></div>
+<section class="card trip">
+ <h2 class="sec-title">פרטי הנסיעה</h2>
+ <div class="rows">
+  <div><span class="badge">הלוך</span><b>חמישי <span class="ltr" dir="ltr">10.12</span></b>נחיתה 10:10 · העברה למלון סגורה</div>
+  <div><span class="badge">חזור</span><b>שני <span class="ltr" dir="ltr">14.12</span></b>המראה 11:10 · העברה לשדה סגורה</div>
+  <div><span class="badge gold">מלון</span><b>4 כוכבים · אומוניה</b>2 דק׳ למטרו · 15 דק׳ לארמו · ג׳קוזי ובר על הגג</div>
+ </div>
+ <div class="gal"><figure><img loading="lazy" src="img/hero.jpg" alt=""><figcaption>ג׳קוזי על הגג</figcaption></figure><figure><img loading="lazy" src="img/rooftop_bar.jpg" alt=""><figcaption>בר הגג בשקיעה</figcaption></figure></div>
+</section>
+<section class="card" id="plan"><h2 class="sec-title">מסלול יום־יום</h2><p class="sec-sub">בקצב נינוח, עם מוניות בין השכונות ומנוחה בצהריים. לחיצה על שם מקום פותחת אותו במפה</p>
+<div class="day"><div class="day-h"><span class="d-num">1</span><div><b>חמישי <span class="ltr" dir="ltr">10.12</span></b><i>נחיתה ואורות החג</i></div></div><dl>
+<dt>בוקר</dt><dd>נחיתה ב־10:10 והעברה פרטית למלון</dd>
+<dt>צהריים</dt><dd>מזטים ב־<a href="https://www.google.com/maps/search/?api=1&query=Ta%20Karamanlidika%20tou%20Fani%20Athens" target="_blank" rel="noopener">Ta Karamanlidika tou Fani</a>, 7 דקות הליכה מהמלון</dd>
+<dt>אחה״צ</dt><dd>צ׳ק־אין ומנוחה</dd>
+<dt>ערב</dt><dd>עץ החג והאורות בסינטגמה, קניות בארמו ובכלבו Attica, וארוחת ערב ב־<a href="https://www.google.com/maps/search/?api=1&query=Tudor%20Hall%20King%20George%20Athens" target="_blank" rel="noopener">Tudor Hall</a></dd>
+</dl></div>
+<div class="day"><div class="day-h"><span class="d-num">2</span><div><b>שישי <span class="ltr" dir="ltr">11.12</span></b><i>אקרופוליס וקולונאקי</i></div></div><dl>
+<dt>בוקר</dt><dd>מונית לאקרופוליס ב־09:00, ואחר כך מוזיאון האקרופוליס</dd>
+<dt>צהריים</dt><dd>ב<a href="https://www.google.com/maps/search/?api=1&query=Acropolis%20Museum%20Restaurant%20Athens" target="_blank" rel="noopener">מסעדת מוזיאון האקרופוליס</a>, עם נוף לפרתנון</dd>
+<dt>אחה״צ</dt><dd>מנוחה במלון, ואז בוטיקים ובתי קפה בקולונאקי</dd>
+<dt>ערב</dt><dd>ארוחת ערב ב־<a href="https://www.google.com/maps/search/?api=1&query=Simul%20Kolonaki%20Athens" target="_blank" rel="noopener">Simul</a> או ב־<a href="https://www.google.com/maps/search/?api=1&query=Iodio%20Kolonaki%20Athens" target="_blank" rel="noopener">Iodio</a></dd>
+</dl></div>
+<div class="day"><div class="day-h"><span class="d-num">3</span><div><b>שבת <span class="ltr" dir="ltr">12.12</span></b><i>בוקר הקניות הגדול</i></div></div><dl>
+<dt>בוקר</dt><dd>יוגורט ודבש ב־<a href="https://www.google.com/maps/search/?api=1&query=Stani%20Galaktopoleio%20Omonia%20Athens" target="_blank" rel="noopener">Stani</a>, ואז רחוב ארמו בירידה הנוחה עד מונסטירקי</dd>
+<dt>צהריים</dt><dd>ארוחה ב־<a href="https://www.google.com/maps/search/?api=1&query=Ateno%20Monastiraki%20Athens" target="_blank" rel="noopener">Ateno</a></dd>
+<dt>אחה״צ</dt><dd>מזכרות בפלאקה ומנוחה. אופציונלי: כפר חג המולד בפדיון טו ארֵאוס</dd>
+<dt>ערב</dt><dd>מוזיקה יוונית חיה ב־<a href="https://www.google.com/maps/search/?api=1&query=Klimataria%20Psyrri%20Athens" target="_blank" rel="noopener">Klimataria</a> או ערב שקט ב־<a href="https://www.google.com/maps/search/?api=1&query=Aleria%20Metaxourgeio%20Athens" target="_blank" rel="noopener">Aleria</a></dd>
+</dl></div>
+<div class="day"><div class="day-h"><span class="d-num">4</span><div><b>ראשון <span class="ltr" dir="ltr">13.12</span></b><i>יום האאוטלט</i></div></div><dl>
+<dt>בוקר</dt><dd>בוקר חופשי ונינוח במלון</dd>
+<dt>צהריים</dt><dd><a href="https://www.google.com/maps/search/?api=1&query=McArthurGlen%20Designer%20Outlet%20Athens%20Athens" target="_blank" rel="noopener">McArthurGlen Designer Outlet</a>: מעל 100 מותגים בהנחות של <span class="ltr" dir="ltr">30%–70%</span></dd>
+<dt>אחה״צ</dt><dd>חזרה למלון ואריזה</dd>
+<dt>ערב</dt><dd>ארוחת פרידה מול האקרופוליס המוארת ב־<a href="https://www.google.com/maps/search/?api=1&query=Sense%20Restaurant%20AthensWas%20Athens" target="_blank" rel="noopener">Sense</a></dd>
+</dl></div>
+<div class="day"><div class="day-h"><span class="d-num">5</span><div><b>שני <span class="ltr" dir="ltr">14.12</span></b><i>טסות הביתה</i></div></div><dl>
+<dt>בוקר</dt><dd>ארוחת בוקר ואיסוף מהמלון לפי שעת ההעברה</dd>
+<dt>11:10</dt><dd>המראה הביתה ✈️</dd>
+</dl></div>
+</section>
+<section class="card" id="shop"><h2 class="sec-title">איפה עושים קניות</h2><div class="grid">
+<a class="tile" href="https://www.google.com/maps/search/?api=1&query=Ermou%20Street%20Athens" target="_blank" rel="noopener"><span class="e">👗</span><b>רחוב ארמו</b><span class="d">המדרחוב המרכזי עם כל רשתות האופנה</span><span class="go"><svg viewBox="0 0 24 24" width="14" height="14" fill="currentColor"><path d="M12 2a7 7 0 0 0-7 7c0 5 7 13 7 13s7-8 7-13a7 7 0 0 0-7-7zm0 9.5A2.5 2.5 0 1 1 12 6a2.5 2.5 0 0 1 0 5z"/></svg> למפה</span></a>
+<a class="tile" href="https://www.google.com/maps/search/?api=1&query=Attica%20Department%20Store%20Athens" target="_blank" rel="noopener"><span class="e">🏬</span><b>כלבו Attica</b><span class="d">כל המותגים והקוסמטיקה תחת קורת גג אחת</span><span class="go"><svg viewBox="0 0 24 24" width="14" height="14" fill="currentColor"><path d="M12 2a7 7 0 0 0-7 7c0 5 7 13 7 13s7-8 7-13a7 7 0 0 0-7-7zm0 9.5A2.5 2.5 0 1 1 12 6a2.5 2.5 0 0 1 0 5z"/></svg> למפה</span></a>
+<a class="tile" href="https://www.google.com/maps/search/?api=1&query=Kolonaki%20Square%20Athens" target="_blank" rel="noopener"><span class="e">💎</span><b>קולונאקי</b><span class="d">בוטיקים, מעצבים יווניים ויוקרה</span><span class="go"><svg viewBox="0 0 24 24" width="14" height="14" fill="currentColor"><path d="M12 2a7 7 0 0 0-7 7c0 5 7 13 7 13s7-8 7-13a7 7 0 0 0-7-7zm0 9.5A2.5 2.5 0 1 1 12 6a2.5 2.5 0 0 1 0 5z"/></svg> למפה</span></a>
+<a class="tile" href="https://www.google.com/maps/search/?api=1&query=Pandrossou%20Street%20Athens" target="_blank" rel="noopener"><span class="e">🏺</span><b>פלאקה ומונסטירקי</b><span class="d">סנדלי עור, תכשיטים ומזכרות</span><span class="go"><svg viewBox="0 0 24 24" width="14" height="14" fill="currentColor"><path d="M12 2a7 7 0 0 0-7 7c0 5 7 13 7 13s7-8 7-13a7 7 0 0 0-7-7zm0 9.5A2.5 2.5 0 1 1 12 6a2.5 2.5 0 0 1 0 5z"/></svg> למפה</span></a>
+<a class="tile" href="https://www.google.com/maps/search/?api=1&query=Hondos%20Center%20Omonia%20Athens" target="_blank" rel="noopener"><span class="e">🧴</span><b>Hondos Center</b><span class="d">קוסמטיקה יוונית, ממש ליד המלון</span><span class="go"><svg viewBox="0 0 24 24" width="14" height="14" fill="currentColor"><path d="M12 2a7 7 0 0 0-7 7c0 5 7 13 7 13s7-8 7-13a7 7 0 0 0-7-7zm0 9.5A2.5 2.5 0 1 1 12 6a2.5 2.5 0 0 1 0 5z"/></svg> למפה</span></a>
+<a class="tile" href="https://www.google.com/maps/search/?api=1&query=Varvakios%20Central%20Market%20Athens" target="_blank" rel="noopener"><span class="e">🍯</span><b>השוק המרכזי</b><span class="d">דבש, תבלינים, זיתים ופיסטוקים</span><span class="go"><svg viewBox="0 0 24 24" width="14" height="14" fill="currentColor"><path d="M12 2a7 7 0 0 0-7 7c0 5 7 13 7 13s7-8 7-13a7 7 0 0 0-7-7zm0 9.5A2.5 2.5 0 1 1 12 6a2.5 2.5 0 0 1 0 5z"/></svg> למפה</span></a>
+<a class="tile" href="https://www.google.com/maps/search/?api=1&query=Mastiha%20Shop%20Panepistimiou%20Athens" target="_blank" rel="noopener"><span class="e">🎁</span><b>Mastiha Shop</b><span class="d">מתנות מסטיק ארוזות יפה</span><span class="go"><svg viewBox="0 0 24 24" width="14" height="14" fill="currentColor"><path d="M12 2a7 7 0 0 0-7 7c0 5 7 13 7 13s7-8 7-13a7 7 0 0 0-7-7zm0 9.5A2.5 2.5 0 1 1 12 6a2.5 2.5 0 0 1 0 5z"/></svg> למפה</span></a>
+<a class="tile" href="https://www.google.com/maps/search/?api=1&query=McArthurGlen%20Designer%20Outlet%20Athens%20Athens" target="_blank" rel="noopener"><span class="e">🏷️</span><b>McArthurGlen Outlet</b><span class="d">הנחות של <span class="ltr" dir="ltr">30%–70%</span></span><span class="go"><svg viewBox="0 0 24 24" width="14" height="14" fill="currentColor"><path d="M12 2a7 7 0 0 0-7 7c0 5 7 13 7 13s7-8 7-13a7 7 0 0 0-7-7zm0 9.5A2.5 2.5 0 1 1 12 6a2.5 2.5 0 0 1 0 5z"/></svg> למפה</span></a>
+</div><div class="bag">💶 <b>החזר מע״מ:</b> על קנייה של יותר מ־50€ בקבלה אחת מבקשים בקופה טופס Tax Free ומציגים דרכון. בשדה מחתימים את הטופס במכס לפני הצ׳ק־אין</div></section>
+<section class="card" id="food"><h2 class="sec-title">מסעדות מומלצות</h2><p class="sec-sub">לחיצה על מסעדה פותחת אותה במפה. לארוחות הערב כדאי להזמין שולחן מראש</p>
+<h3 class="sub">עם נוף לאקרופוליס</h3><div class="list">
+<a class="item" href="https://www.google.com/maps/search/?api=1&query=Tudor%20Hall%20King%20George%20Athens" target="_blank" rel="noopener"><div><b>Tudor Hall</b><span>יווני עכשווי בקומה השביעית</span></div><em>סינטגמה</em><span class="go"><svg viewBox="0 0 24 24" width="14" height="14" fill="currentColor"><path d="M12 2a7 7 0 0 0-7 7c0 5 7 13 7 13s7-8 7-13a7 7 0 0 0-7-7zm0 9.5A2.5 2.5 0 1 1 12 6a2.5 2.5 0 0 1 0 5z"/></svg></span></a>
+<a class="item" href="https://www.google.com/maps/search/?api=1&query=Sense%20Restaurant%20AthensWas%20Athens" target="_blank" rel="noopener"><div><b>Sense</b><span>תפריט טעימות עם שקיעה</span></div><em>מקריאני</em><span class="go"><svg viewBox="0 0 24 24" width="14" height="14" fill="currentColor"><path d="M12 2a7 7 0 0 0-7 7c0 5 7 13 7 13s7-8 7-13a7 7 0 0 0-7-7zm0 9.5A2.5 2.5 0 1 1 12 6a2.5 2.5 0 0 1 0 5z"/></svg></span></a>
+<a class="item" href="https://www.google.com/maps/search/?api=1&query=Kuzina%20Thissio%20Athens" target="_blank" rel="noopener"><div><b>Kuzina</b><span>יווני מודרני עם גג</span></div><em>תיסיו</em><span class="go"><svg viewBox="0 0 24 24" width="14" height="14" fill="currentColor"><path d="M12 2a7 7 0 0 0-7 7c0 5 7 13 7 13s7-8 7-13a7 7 0 0 0-7-7zm0 9.5A2.5 2.5 0 1 1 12 6a2.5 2.5 0 0 1 0 5z"/></svg></span></a>
+<a class="item" href="https://www.google.com/maps/search/?api=1&query=A%20for%20Athens%20rooftop%20bar%20Athens" target="_blank" rel="noopener"><div><b>A for Athens</b><span>בר גג לקוקטייל ערב</span></div><em>מונסטירקי</em><span class="go"><svg viewBox="0 0 24 24" width="14" height="14" fill="currentColor"><path d="M12 2a7 7 0 0 0-7 7c0 5 7 13 7 13s7-8 7-13a7 7 0 0 0-7-7zm0 9.5A2.5 2.5 0 1 1 12 6a2.5 2.5 0 0 1 0 5z"/></svg></span></a>
 </div>
-
-<footer>
-  <div class="brand">Masia Global Journeys · סוכנות נסיעות</div>
-  <p>ההמלצות נכונות לזמן הכתיבה. שעות הפתיחה עשויות להשתנות, ולכן כדאי לאשר מול המקום לפני ההגעה.</p>
-</footer>
+<h3 class="sub">שף ושמות חמים</h3><div class="list">
+<a class="item" href="https://www.google.com/maps/search/?api=1&query=Ateno%20Monastiraki%20Athens" target="_blank" rel="noopener"><div><b>Ateno</b><span>מתכונים יווניים בגרסה מחודשת</span></div><em>מונסטירקי</em><span class="go"><svg viewBox="0 0 24 24" width="14" height="14" fill="currentColor"><path d="M12 2a7 7 0 0 0-7 7c0 5 7 13 7 13s7-8 7-13a7 7 0 0 0-7-7zm0 9.5A2.5 2.5 0 1 1 12 6a2.5 2.5 0 0 1 0 5z"/></svg></span></a>
+<a class="item" href="https://www.google.com/maps/search/?api=1&query=Simul%20Kolonaki%20Athens" target="_blank" rel="noopener"><div><b>Simul</b><span>מנות שיתוף יצירתיות</span></div><em>קולונאקי</em><span class="go"><svg viewBox="0 0 24 24" width="14" height="14" fill="currentColor"><path d="M12 2a7 7 0 0 0-7 7c0 5 7 13 7 13s7-8 7-13a7 7 0 0 0-7-7zm0 9.5A2.5 2.5 0 1 1 12 6a2.5 2.5 0 0 1 0 5z"/></svg></span></a>
+<a class="item" href="https://www.google.com/maps/search/?api=1&query=Iodio%20Kolonaki%20Athens" target="_blank" rel="noopener"><div><b>Iodio</b><span>מטבח ים מודרני</span></div><em>קולונאקי</em><span class="go"><svg viewBox="0 0 24 24" width="14" height="14" fill="currentColor"><path d="M12 2a7 7 0 0 0-7 7c0 5 7 13 7 13s7-8 7-13a7 7 0 0 0-7-7zm0 9.5A2.5 2.5 0 1 1 12 6a2.5 2.5 0 0 1 0 5z"/></svg></span></a>
+<a class="item" href="https://www.google.com/maps/search/?api=1&query=Aleria%20Metaxourgeio%20Athens" target="_blank" rel="noopener"><div><b>Aleria</b><span>טעימות בבית ניאו־קלאסי</span></div><em>ליד המלון</em><span class="go"><svg viewBox="0 0 24 24" width="14" height="14" fill="currentColor"><path d="M12 2a7 7 0 0 0-7 7c0 5 7 13 7 13s7-8 7-13a7 7 0 0 0-7-7zm0 9.5A2.5 2.5 0 1 1 12 6a2.5 2.5 0 0 1 0 5z"/></svg></span></a>
+<a class="item" href="https://www.google.com/maps/search/?api=1&query=Makris%20restaurant%20Thissio%20Athens" target="_blank" rel="noopener"><div><b>Makris</b><span>כוכב מישלן</span></div><em>תיסיו</em><span class="go"><svg viewBox="0 0 24 24" width="14" height="14" fill="currentColor"><path d="M12 2a7 7 0 0 0-7 7c0 5 7 13 7 13s7-8 7-13a7 7 0 0 0-7-7zm0 9.5A2.5 2.5 0 1 1 12 6a2.5 2.5 0 0 1 0 5z"/></svg></span></a>
+</div>
+<h3 class="sub">יווני אמיתי ומתוקים</h3><div class="list">
+<a class="item" href="https://www.google.com/maps/search/?api=1&query=Ta%20Karamanlidika%20tou%20Fani%20Athens" target="_blank" rel="noopener"><div><b>Ta Karamanlidika tou Fani</b><span>מעדנייה־טברנה עם מזטים</span></div><em>ליד השוק</em><span class="go"><svg viewBox="0 0 24 24" width="14" height="14" fill="currentColor"><path d="M12 2a7 7 0 0 0-7 7c0 5 7 13 7 13s7-8 7-13a7 7 0 0 0-7-7zm0 9.5A2.5 2.5 0 1 1 12 6a2.5 2.5 0 0 1 0 5z"/></svg></span></a>
+<a class="item" href="https://www.google.com/maps/search/?api=1&query=Klimataria%20Psyrri%20Athens" target="_blank" rel="noopener"><div><b>Klimataria</b><span>טברנה עם מוזיקה חיה</span></div><em>פסירי</em><span class="go"><svg viewBox="0 0 24 24" width="14" height="14" fill="currentColor"><path d="M12 2a7 7 0 0 0-7 7c0 5 7 13 7 13s7-8 7-13a7 7 0 0 0-7-7zm0 9.5A2.5 2.5 0 1 1 12 6a2.5 2.5 0 0 1 0 5z"/></svg></span></a>
+<a class="item" href="https://www.google.com/maps/search/?api=1&query=Kostas%20souvlaki%20Agia%20Irini%20Athens" target="_blank" rel="noopener"><div><b>Kostas Souvlaki</b><span>הסובלקי המפורסם של העיר</span></div><em>אגיה איריני</em><span class="go"><svg viewBox="0 0 24 24" width="14" height="14" fill="currentColor"><path d="M12 2a7 7 0 0 0-7 7c0 5 7 13 7 13s7-8 7-13a7 7 0 0 0-7-7zm0 9.5A2.5 2.5 0 1 1 12 6a2.5 2.5 0 0 1 0 5z"/></svg></span></a>
+<a class="item" href="https://www.google.com/maps/search/?api=1&query=Stani%20Galaktopoleio%20Omonia%20Athens" target="_blank" rel="noopener"><div><b>Stani</b><span>יוגורט ודבש לבוקר</span></div><em>ליד המלון</em><span class="go"><svg viewBox="0 0 24 24" width="14" height="14" fill="currentColor"><path d="M12 2a7 7 0 0 0-7 7c0 5 7 13 7 13s7-8 7-13a7 7 0 0 0-7-7zm0 9.5A2.5 2.5 0 1 1 12 6a2.5 2.5 0 0 1 0 5z"/></svg></span></a>
+<a class="item" href="https://www.google.com/maps/search/?api=1&query=Lukumades%20Aiolou%20Athens" target="_blank" rel="noopener"><div><b>Lukumades</b><span>לוקומדס חמים עם דבש</span></div><em>רחוב Aiolou</em><span class="go"><svg viewBox="0 0 24 24" width="14" height="14" fill="currentColor"><path d="M12 2a7 7 0 0 0-7 7c0 5 7 13 7 13s7-8 7-13a7 7 0 0 0-7-7zm0 9.5A2.5 2.5 0 1 1 12 6a2.5 2.5 0 0 1 0 5z"/></svg></span></a>
+</div>
+<p class="kosher">🟢 לשומרות כשרות: <a href="https://www.google.com/maps/search/?api=1&query=Gostijo%20kosher%20restaurant%20Athens" target="_blank" rel="noopener">Gostijo</a>, מסעדה כשרה בפסירי</p></section>
+<section class="card" id="tips"><h2 class="sec-title">טיפים לדרך</h2><div class="tips">
+<div><span>🧥</span><b>מזג אוויר</b><span class="ltr" dir="ltr">10–16°</span> ולפעמים גשם. מומלץ להביא מעיל קל, מטרייה ונעליים נוחות</div>
+<div><span>🚕</span><b>מוניות</b>FreeNow או Uber, נסיעה במרכז עולה בערך <span class="ltr" dir="ltr">5–10€</span></div>
+<div><span>💳</span><b>תשלום</b>אשראי מתקבל כמעט בכל מקום. טיפ מקובל: <span class="ltr" dir="ltr">5%–10%</span></div>
+<div><span>🎟️</span><b>אקרופוליס</b>כדאי להזמין כרטיסים עם שעת כניסה מראש</div>
+</div></section>
+<a class="cta" target="_blank" rel="noopener" href="https://wa.me/972552991289?text=%D7%94%D7%99%D7%99%20Masia%20%F0%9F%91%8B%20%D7%99%D7%A9%20%D7%9C%D7%99%20%D7%A9%D7%90%D7%9C%D7%94%20%D7%A2%D7%9C%20%D7%94%D7%98%D7%99%D7%95%D7%9C%20%D7%91%D7%90%D7%AA%D7%95%D7%A0%D7%94"><svg viewBox="0 0 24 24" fill="#fff"><path d="M17.5 14.4c-.3-.1-1.8-.9-2-1-.3-.1-.5-.1-.7.1-.2.3-.8 1-.9 1.2-.2.2-.3.2-.6.1-.3-.1-1.3-.5-2.4-1.5-.9-.8-1.5-1.8-1.7-2.1-.2-.3 0-.5.1-.6l.4-.5c.2-.2.2-.3.3-.5.1-.2 0-.4 0-.5l-.9-2.2c-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.5s1.1 2.9 1.2 3.1c.1.2 2.1 3.2 5.1 4.5.7.3 1.3.5 1.7.6.7.2 1.4.2 1.9.1.6-.1 1.8-.7 2-1.4.2-.7.2-1.3.2-1.4-.1-.2-.3-.3-.6-.4zM12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2z"/></svg><span>שאלה בזמן הטיול? כתבו לנו</span></a>
+<p class="phone">וואטסאפ · <span>+972552991289</span></p>
+<p class="valid">נסיעה מהנה וחג שמח! ✨</p>
+</div>
+<footer><div class="brand">Masia Global Journeys · סוכנות נסיעות</div><p>שעות הפתיחה עשויות להשתנות. כדאי לאשר מול המקום לפני ההגעה.</p></footer>
 <div class="lb" id="lb"><button aria-label="סגור">✕</button><img alt=""></div>
-<script>
-const lb=document.getElementById("lb");
-document.addEventListener("click",e=>{const f=e.target.closest(".gal figure");if(f){lb.querySelector("img").src=f.querySelector("img").src;lb.classList.add("on")}else if(e.target.closest(".lb"))lb.classList.remove("on")});
-</script>
+<script>const lb=document.getElementById("lb");document.addEventListener("click",e=>{const f=e.target.closest(".gal figure");if(f){lb.querySelector("img").src=f.querySelector("img").src;lb.classList.add("on")}else if(e.target.closest(".lb"))lb.classList.remove("on")});</script>
 </body>
 </html>
