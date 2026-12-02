@@ -1,0 +1,407 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl" data-theme="1">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>אתונה בחג · המדריך האישי | Masia</title>
+<link rel="icon" href="img/logo.png">
+<meta property="og:site_name" content="Masia Global Journeys">
+<meta property="og:title" content="אתונה בחג 🎄 המדריך האישי שלכן | Masia">
+<meta property="og:description" content="מסלול יום־יום, קניות ומסעדות (כולל כשרות) · 10–14.12.2026">
+<meta property="og:image" content="https://masiatravels.github.io/athens-guide-1012/img/og.jpg">
+<meta property="og:url" content="https://masiatravels.github.io/athens-guide-1012/">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Rubik:wght@400;500;700;800&family=Heebo:wght@300;400;500;700&display=swap" rel="stylesheet">
+<style>
+/* ---------- THEMES ---------- */
+:root, [data-theme="1"]{
+  --bg:#f6f1e9; --card:#ffffff; --soft:#faf6f0; --line:#e8dfd2;
+  --ink:#16213e; --text:#3b4256; --muted:#7c7f8c;
+  --accent:#b8975f; --accent-soft:#f1e7d6;
+  --dark:#16213e; --dark-text:#fff;
+  --head:'Rubik',sans-serif; --body:'Heebo',sans-serif;
+  --radius:22px; --shadow:0 10px 30px -18px rgba(22,33,62,.35);
+}
+[data-theme="2"]{
+  --bg:#0d1424; --card:#151f35; --soft:#1b2742; --line:#26324f;
+  --ink:#f3ead9; --text:#c9cbd4; --muted:#8990a3;
+  --accent:#d4b47c; --accent-soft:#2a3350;
+  --dark:#d4b47c; --dark-text:#0d1424;
+  --head:'Frank Ruhl Libre',serif; --body:'Heebo',sans-serif;
+  --radius:18px; --shadow:0 14px 40px -20px rgba(0,0,0,.8);
+}
+[data-theme="3"]{
+  --bg:#ffffff; --card:#ffffff; --soft:#f4f6f9; --line:#e6e9ef;
+  --ink:#0f1b33; --text:#3d4558; --muted:#80879a;
+  --accent:#c49a54; --accent-soft:#f6eedf;
+  --dark:#0f1b33; --dark-text:#fff;
+  --head:'Rubik',sans-serif; --body:'Heebo',sans-serif;
+  --radius:28px; --shadow:none;
+}
+
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--text);font-family:var(--body);font-size:16px;line-height:1.6;-webkit-font-smoothing:antialiased;padding-bottom:96px;transition:background .3s}
+img{display:block;max-width:100%}
+.wrap{max-width:720px;margin:0 auto;padding:0 18px}
+h1,h2,h3,.num{font-family:var(--head);color:var(--ink)}
+
+/* preview switcher (only for choosing a design) */
+.switcher{position:sticky;top:0;z-index:50;display:flex;gap:6px;justify-content:center;align-items:center;padding:8px;background:rgba(0,0,0,.78);backdrop-filter:blur(8px);font:500 13px var(--body);color:#fff}
+.switcher button{border:0;border-radius:99px;padding:6px 14px;font:inherit;cursor:pointer;background:rgba(255,255,255,.14);color:#fff}
+.switcher button.on{background:#d4b47c;color:#111}
+
+/* header + hero */
+header{display:flex;justify-content:center;padding:22px 0 18px}
+header img{height:74px;border-radius:10px}
+.hero{position:relative;border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow);aspect-ratio:4/3.4;max-height:520px;width:100%}
+.hero img{width:100%;height:100%;object-fit:cover}
+.hero.nophoto{aspect-ratio:auto;min-height:250px;background:radial-gradient(120% 90% at 85% 10%,#2b3a63 0%,#16213e 60%)}
+.hero.nophoto img{display:none}
+.hero.nophoto .over{position:relative}
+.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(10,16,30,0) 35%,rgba(10,16,30,.82) 100%)}
+.hero .over{position:absolute;inset:auto 0 0 0;padding:24px 22px;z-index:2;color:#fff}
+.eyebrow{display:inline-block;font:700 12px var(--body);letter-spacing:.25em;color:var(--accent);margin-bottom:6px}
+.hero .eyebrow{color:#f1d9a8}
+.hero h1{color:#fff;font-size:clamp(24px,6.4vw,36px);line-height:1.2;font-weight:800}
+[data-theme="2"] .hero h1{font-weight:900}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
+.chip{display:inline-flex;align-items:center;gap:6px;padding:5px 12px;border-radius:99px;font-size:13.5px;font-weight:500;background:rgba(255,255,255,.16);backdrop-filter:blur(6px);color:#fff;border:1px solid rgba(255,255,255,.25)}
+
+/* sections */
+section.card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:24px 20px;margin-top:18px;box-shadow:var(--shadow)}
+[data-theme="3"] section.card{border:0;border-top:1px solid var(--line);border-radius:0;padding:30px 4px;margin-top:0}
+.sec-title{display:flex;align-items:center;gap:10px;font-size:22px;font-weight:800;margin-bottom:6px}
+.sec-title::before{content:"";width:5px;height:24px;border-radius:9px;background:linear-gradient(var(--accent),var(--ink))}
+.sec-sub{color:var(--muted);font-size:15px;margin-bottom:16px}
+
+/* options */
+.opts{display:grid;gap:12px}
+.opt{position:relative;display:block;cursor:pointer;background:var(--soft);border:2px solid transparent;border-radius:calc(var(--radius) - 6px);padding:18px 18px 16px;transition:.2s}
+.opt input{position:absolute;opacity:0}
+.opt.on{border-color:var(--accent);background:var(--accent-soft)}
+.opt .tag{font:700 15px var(--head);color:var(--ink)}
+.opt .meta{font-size:14px;color:var(--muted)}
+.opt .pp{font-size:34px;font-weight:800;line-height:1.15;margin-top:8px}
+.opt .pp small{font-size:17px;font-weight:600}
+.opt .cp{font-size:14.5px;color:var(--text)}
+.opt .cp b{color:var(--ink)}
+.opt .radio{position:absolute;top:18px;left:18px;width:24px;height:24px;border-radius:50%;border:2px solid var(--line);display:grid;place-items:center}
+.opt.on .radio{border-color:var(--accent);background:var(--accent)}
+.opt.on .radio::after{content:"✓";color:#fff;font-size:13px;font-weight:700}
+.note{font-size:14px;color:var(--muted);margin-top:12px;padding-top:12px;border-top:1px dashed var(--line)}
+
+/* flights */
+.leg{border:1px solid var(--line);border-radius:18px;padding:14px 16px;margin-top:12px;background:var(--soft)}
+.leg-top{display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+.badge{background:var(--dark);color:var(--dark-text);font:700 13px var(--head);padding:5px 14px;border-radius:99px}
+.leg-when{font:700 16px var(--head);color:var(--ink)}
+.route{display:flex;align-items:center;gap:10px;margin:12px 0 6px;font:700 17px var(--head);color:var(--ink)}
+.route .line{flex:1;height:2px;background:repeating-linear-gradient(90deg,var(--accent) 0 6px,transparent 6px 11px);position:relative}
+.route .line::after{content:"✈";position:absolute;top:50%;left:50%;transform:translate(-50%,-55%) scaleX(-1);color:var(--accent);font-size:15px;background:var(--soft);padding:0 4px}
+.leg-info{font-size:14px;color:var(--muted)}
+.leg-info b{color:var(--text);font-weight:600}
+.bag{margin-top:14px;padding:12px 14px;border-radius:14px;background:var(--accent-soft);color:var(--ink);font-size:14.5px;font-weight:500}
+
+/* hotels */
+.h-meta{display:flex;flex-wrap:wrap;gap:6px 14px;font-size:14.5px;color:var(--muted);margin-bottom:12px}
+.stars{color:var(--accent);letter-spacing:2px}
+.rating{display:flex;align-items:center;gap:12px;margin:4px 0 14px}
+.score{background:var(--dark);color:var(--dark-text);font:800 18px var(--head);border-radius:12px 12px 12px 3px;padding:6px 10px;min-width:52px;text-align:center}
+.rating b{display:block;color:var(--ink);font-size:15px}
+.rating span{font-size:13.5px;color:var(--muted)}
+.gal{display:flex;gap:10px;overflow-x:auto;scroll-snap-type:x mandatory;margin:0 -20px;padding:0 20px 6px;scrollbar-width:none}
+.gal::-webkit-scrollbar{display:none}
+.gal figure{position:relative;flex:0 0 84%;scroll-snap-align:center;border-radius:16px;overflow:hidden;aspect-ratio:4/3;cursor:zoom-in}
+.gal figure:only-child{flex-basis:100%}
+.gal img{width:100%;height:100%;object-fit:cover;transition:transform .5s}
+.gal figure:hover img{transform:scale(1.04)}
+.gal figcaption{position:absolute;bottom:0;inset-inline:0;padding:22px 12px 8px;font-size:13px;color:#fff;background:linear-gradient(transparent,rgba(0,0,0,.6))}
+.dots{display:flex;justify-content:center;gap:5px;margin-top:6px}
+.dots i{width:6px;height:6px;border-radius:9px;background:var(--line)}
+.near{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin:14px 0 4px}
+.near div{background:var(--soft);border-radius:12px;padding:9px 11px;font-size:13.5px;line-height:1.35}
+.near div b{display:block;color:var(--ink);font-family:var(--head);font-size:15px}
+ul.dots-list{list-style:none;margin-top:12px}
+ul.dots-list li{position:relative;padding:5px 22px 5px 0;font-size:15.5px}
+ul.dots-list li::before{content:"";position:absolute;right:4px;top:14px;width:8px;height:8px;border-radius:50%;background:var(--accent)}
+.info-box{margin-top:12px;padding:13px 15px;border-radius:14px;background:var(--accent-soft);color:var(--ink);font-size:14.5px;line-height:1.6}
+.info-box.about{background:var(--soft);color:var(--text)}
+.info-box b{color:var(--ink)}
+.policy{margin-top:14px;display:inline-flex;align-items:center;gap:7px;font-size:13.5px;font-weight:500;color:var(--muted);border:1px solid var(--line);border-radius:99px;padding:5px 13px}
+
+/* itinerary */
+.tl{position:relative;margin-top:8px}
+.tl::before{content:"";position:absolute;right:58px;top:8px;bottom:8px;width:2px;background:var(--line)}
+.tl-row{display:grid;grid-template-columns:52px 1fr;gap:22px;padding:9px 0;position:relative}
+.tl-row::before{content:"";position:absolute;right:53px;top:16px;width:12px;height:12px;border-radius:50%;background:var(--card);border:3px solid var(--accent)}
+.tl-d{font:800 14.5px var(--head);color:var(--ink);text-align:left;direction:ltr;white-space:nowrap}
+.tl-t{font-size:15px}
+
+/* incl */
+.incl li::before{content:"✓"!important;background:none!important;color:var(--accent);font-weight:800;top:4px!important;right:2px!important;width:auto!important;height:auto!important}
+.excl{margin-top:20px;padding-top:16px;border-top:1px dashed var(--line)}
+.excl h3{font-size:17px;margin-bottom:6px}
+.excl p{font-size:14.5px;color:var(--muted)}
+
+/* total */
+.total{margin-top:18px;border-radius:var(--radius);padding:28px 22px;text-align:center;background:var(--dark);color:var(--dark-text);box-shadow:var(--shadow)}
+.total .lbl{font-size:15px;opacity:.85}
+.total .big{font:800 clamp(42px,12vw,58px)/1.1 var(--head);color:var(--dark-text);margin:6px 0}
+.total .pp{font:700 17px var(--head)}
+.total p{font-size:14px;opacity:.85;margin-top:10px}
+.total hr{border:0;border-top:1px solid currentColor;opacity:.2;margin:18px 0}
+.pay{display:flex;flex-wrap:wrap;justify-content:center;gap:8px;margin-top:10px}
+.pay span{font-size:13px;padding:5px 11px;border-radius:99px;border:1px solid currentColor;opacity:.9}
+.valid{text-align:center;margin-top:16px;font-size:14.5px;color:var(--muted)}
+.valid b{color:var(--ink)}
+
+/* CTA */
+.cta{display:flex;align-items:center;justify-content:center;gap:12px;margin:18px auto 8px;max-width:520px;background:#25a35a;color:#fff;text-decoration:none;font:800 19px var(--head);padding:16px 22px;border-radius:99px;box-shadow:0 12px 28px -12px rgba(37,163,90,.7)}
+.cta .p{background:rgba(255,255,255,.2);padding:4px 12px;border-radius:99px;font-size:16px}
+.cta svg{width:26px;height:26px;flex:none}
+.ltr{unicode-bidi:isolate;white-space:nowrap}
+.phone{text-align:center;font:700 15px var(--head);color:var(--ink);direction:rtl}
+.phone span{direction:ltr;unicode-bidi:embed}
+.sticky{position:fixed;bottom:0;inset-inline:0;z-index:40;padding:10px 14px calc(10px + env(safe-area-inset-bottom));background:linear-gradient(transparent,var(--bg) 35%);transform:translateY(120%);transition:transform .35s}
+.sticky.show{transform:none}
+.sticky .cta{margin:0 auto;font-size:17px;padding:13px 18px}
+
+footer{margin-top:34px;background:#16213e;color:#d5d9e3;text-align:center;padding:30px 20px 40px;font-size:13.5px}
+[data-theme="2"] footer{background:#080d18}
+footer .brand{font:700 16px 'Rubik';color:#fff;margin-bottom:4px}
+footer p{max-width:560px;margin:4px auto;opacity:.85}
+
+/* lightbox */
+.lb{position:fixed;inset:0;z-index:100;background:rgba(0,0,0,.92);display:none;align-items:center;justify-content:center;padding:16px}
+.lb.on{display:flex}
+.lb img{max-height:86vh;border-radius:12px}
+.lb button{position:absolute;top:14px;left:14px;width:42px;height:42px;border-radius:50%;border:0;background:#fff;font-size:20px;cursor:pointer}
+@media(min-width:700px){.gal figure{flex-basis:62%}.opts{grid-template-columns:1fr 1fr}}
+
+.sell{margin-top:18px;border-radius:22px;padding:22px 18px;background:linear-gradient(135deg,#16213e,#22305a);border:1.5px solid #b8975f;color:#fff;text-align:center;position:relative;box-shadow:var(--shadow)}
+.sell::before{content:"";position:absolute;inset:7px;border:1px dashed rgba(184,151,95,.55);border-radius:16px;pointer-events:none}
+.sell .stars3{font-size:12px;letter-spacing:3px;color:#e9d3a6}
+.sell .s-title{font:800 22px var(--head);margin:6px 0 4px}
+.sell .s-sub{color:#f1e4c8;font-size:14.5px;margin-bottom:14px}
+.s-grid{display:grid;grid-template-columns:1fr 1fr;gap:9px}
+.s-grid div{background:rgba(255,255,255,.07);border-radius:14px;padding:10px 8px;font-size:13px;line-height:1.35;color:#e8e2d4}
+.s-grid span{display:block;font-size:20px}
+.s-grid b{display:block;color:#d9b97c;font:800 17px var(--head);margin:2px 0}
+.s-foot{margin-top:14px;color:#d9b97c;font-weight:700;font-size:14.5px}
+.day{border:1px solid var(--line);border-radius:18px;padding:14px 14px 6px;margin-top:14px;background:var(--soft)}
+.day-h{display:flex;align-items:center;flex-wrap:wrap;gap:8px 10px;margin-bottom:4px}
+.d-badge{background:var(--dark);color:#fff;font:700 13px var(--head);padding:4px 12px;border-radius:99px}
+.day-h b{font:800 17px var(--head);color:var(--ink)}
+.day-h i{font-style:normal;color:var(--accent);font-weight:700;font-size:14.5px}
+.day .tl-row::before{background:var(--soft)}
+.tl-t b{color:var(--ink)}
+.k{display:block;margin-top:3px;font-size:13.5px;color:#1e7a46;font-weight:600}
+.shops,.rest{display:grid;grid-template-columns:1fr;gap:10px}
+.shops div,.rest div{background:var(--soft);border-radius:14px;padding:12px 14px;font-size:14.5px;line-height:1.5}
+.shops b,.rest b{display:block;font:700 16px var(--head);color:var(--ink);margin-bottom:2px}
+.rest div{border-right:4px solid #2e9e5b}
+.rest .tag{display:table;font-size:12px;font-weight:700;color:#1e7a46;background:#e3f4ea;border-radius:99px;padding:2px 10px;margin-bottom:5px}
+h3.sub{font-size:17px;margin:16px 0 0}
+@media(min-width:700px){.shops,.rest{grid-template-columns:1fr 1fr}.shops .wide{grid-column:1/-1}}
+.eyebrow{letter-spacing:.04em}</style>
+</head>
+<body>
+<div class="wrap">
+  <header><img src="img/logo.png" alt="Masia Global Journeys"></header>
+
+  <div class="hero">
+    <img src="img/hero.jpg" alt="גג המלון עם ג׳קוזי ונוף לאתונה">
+    <div class="over">
+      <div class="eyebrow">המדריך האישי שלכן</div>
+      <h1>אתונה בחג 🎄 קניות, אוכל ומסלול יום־יום</h1>
+      <div class="chips">
+        <span class="chip">👭 2 נוסעות</span>
+        <span class="chip">🌙 4 לילות</span>
+        <span class="chip">📅 <span class="ltr" dir="ltr">10.12–14.12.2026</span></span>
+      </div>
+    </div>
+  </div>
+
+  <div class="sell">
+    <div class="stars3">✦ ✦ ✦</div>
+    <div class="s-title">🎄 למה אתונה בדיוק עכשיו?</div>
+    <div class="s-sub">אתם מגיעות בשיא החגיגה: העיר מוארת, החנויות בשעות חג ויש חנוכה באוויר</div>
+    <div class="s-grid">
+      <div><span>🌟</span><b>עץ ענק</b>בכיכר סינטגמה ו־21 ק״מ של אורות</div>
+      <div><span>🛍️</span><b>עד 21:00</b>שעות קניות חגיגיות בחמישי ובשישי</div>
+      <div><span>🕎</span><b>נר 7 ו־8</b>של חנוכה בזמן שאתן באתונה</div>
+      <div><span>☀️</span><b><span class="ltr" dir="ltr">10–16°</span></b>מזג אוויר נעים לטיולים</div>
+    </div>
+    <div class="s-foot">✨ סוף שבוע של אורות, קניות ואוכל טוב ✨</div>
+  </div>
+
+  <section class="card">
+    <h2 class="sec-title">הטיסות וההעברות</h2>
+    <div class="leg">
+      <div class="leg-top"><span class="badge">הלוך</span><span class="leg-when">חמישי <span class="ltr" dir="ltr">10.12</span> · נחיתה באתונה 10:10</span></div>
+      <div class="leg-info">העברה פרטית משדה התעופה עד המלון כבר סגורה · כ־40 דקות נסיעה</div>
+    </div>
+    <div class="leg">
+      <div class="leg-top"><span class="badge">חזור</span><span class="leg-when">שני <span class="ltr" dir="ltr">14.12</span> · המראה 11:10</span></div>
+      <div class="leg-info">העברה פרטית מהמלון לשדה התעופה כבר סגורה</div>
+    </div>
+  </section>
+
+  <section class="card">
+    <h2 class="sec-title">המלון שלכן · אומוניה</h2>
+    <div class="h-meta"><span class="stars">★★★★</span><span>4 כוכבים · בלב אתונה</span><span>4 לילות</span></div>
+    <div class="gal">
+      <figure><img loading="lazy" src="img/hero.jpg" alt="ג׳קוזי על הגג"><figcaption>ג׳קוזי על הגג עם נוף לעיר</figcaption></figure>
+      <figure><img loading="lazy" src="img/rooftop_bar.jpg" alt="בר הגג"><figcaption>בר הגג בשקיעה</figcaption></figure>
+    </div>
+    <div class="dots"><i></i><i></i></div>
+    <div class="near">
+      <div><b>2 דק׳</b>הליכה למטרו אומוניה</div>
+      <div><b>15 דק׳</b>לרחוב ארמו ולסינטגמה</div>
+      <div><b>10 דק׳</b>לשוק המרכזי ולפסירי</div>
+      <div><b>גג</b>ג׳קוזי, בר ונוף לעיר</div>
+    </div>
+  </section>
+
+  <section class="card">
+    <h2 class="sec-title">מסלול יום־יום</h2>
+    <p class="sec-sub">בקצב נינוח: מוניות בין השכונות, מנוחה במלון בצהריים, וארוחות במקומות שנוח לשבת בהם. ליד כל ארוחה מופיעה גם אפשרות כשרה 🟢</p>
+
+    <div class="day">
+      <div class="day-h"><span class="d-badge">יום 1</span><b>חמישי <span class="ltr" dir="ltr">10.12</span></b><i>נחיתה, אורות וחנוכה</i></div>
+      <div class="tl">
+        <div class="tl-row"><div class="tl-d">10:10</div><div class="tl-t">נחיתה והעברה פרטית למלון</div></div>
+        <div class="tl-row"><div class="tl-d">12:30</div><div class="tl-t">צהריים ב־<b>Ta Karamanlidika tou Fani</b>: מעדנייה־טברנה עם מזטים, 7 דקות הליכה <span class="k">🟢 כשר: Gostijo בפסירי</span></div></div>
+        <div class="tl-row"><div class="tl-d">15:00</div><div class="tl-t">צ׳ק־אין ומנוחה. שווה לעלות לגג לראות את הנוף</div></div>
+        <div class="tl-row"><div class="tl-d">17:30</div><div class="tl-t">מונית לכיכר סינטגמה: עץ החג, האורות ושער ״מפצח האגוזים״ ברחוב ארמו. קניות רגועות בארמו ובכלבו Attica, שפתוחים עד 21:00 🎉</div></div>
+        <div class="tl-row"><div class="tl-d">20:30</div><div class="tl-t">ארוחת ערב ב־<b>Tudor Hall</b>, ממש על הכיכר, עם נוף לאקרופוליס <span class="k">🟢 כשר: Gostijo (הזמנה אחרונה 21:00)</span></div></div>
+        <div class="tl-row"><div class="tl-d">🕎</div><div class="tl-t">הנר השביעי של חנוכה</div></div>
+      </div>
+    </div>
+
+    <div class="day">
+      <div class="day-h"><span class="d-badge">יום 2</span><b>שישי <span class="ltr" dir="ltr">11.12</span></b><i>אקרופוליס וקולונאקי</i></div>
+      <div class="tl">
+        <div class="tl-row"><div class="tl-d">09:00</div><div class="tl-t">מונית עד הכניסה לאקרופוליס (כדאי להזמין כרטיסים עם שעת כניסה מראש). מי שמתקשה בעלייה יכולה לבקש בכניסה את המעלית</div></div>
+        <div class="tl-row"><div class="tl-d">11:00</div><div class="tl-t">מוזיאון האקרופוליס: שטוח, נוח ומרהיב</div></div>
+        <div class="tl-row"><div class="tl-d">13:00</div><div class="tl-t">צהריים במרפסת של מסעדת המוזיאון עם נוף לפרתנון <span class="k">🟢 כשר: מהמכולת הכשרה בבית חב״ד</span></div></div>
+        <div class="tl-row"><div class="tl-d">14:30</div><div class="tl-t">מנוחה במלון</div></div>
+        <div class="tl-row"><div class="tl-d">17:00</div><div class="tl-t">קולונאקי: בוטיקים, מעצבים יווניים ובתי קפה. הכול פתוח עד 21:00 🎉</div></div>
+        <div class="tl-row"><div class="tl-d">20:00</div><div class="tl-t">ארוחת ערב ב־<b>Simul</b> או ב־<b>Iodio</b> בקולונאקי <span class="k">🟢 כשר: סעודת ליל שבת בבית חב״ד (בהזמנה מראש)</span></div></div>
+        <div class="tl-row"><div class="tl-d">🕎</div><div class="tl-t">הנר השמיני והאחרון של חנוכה</div></div>
+      </div>
+    </div>
+
+    <div class="day">
+      <div class="day-h"><span class="d-badge">יום 3</span><b>שבת <span class="ltr" dir="ltr">12.12</span></b><i>בוקר הקניות הגדול</i></div>
+      <div class="tl">
+        <div class="tl-row"><div class="tl-d">09:30</div><div class="tl-t">ארוחת בוקר יוונית ב־<b>Stani</b>: יוגורט עם דבש ופודינג אורז, 3 דקות מהמלון</div></div>
+        <div class="tl-row"><div class="tl-d">10:30</div><div class="tl-t">מונית לסינטגמה, ומשם רחוב ארמו בירידה הנוחה לכיוון מונסטירקי: רשתות האופנה, Hondos Center וקוסמטיקה יוונית</div></div>
+        <div class="tl-row"><div class="tl-d">13:30</div><div class="tl-t">צהריים בישיבה נוחה ב־<b>Ateno</b> במונסטירקי <span class="k">🟢 כשר: סעודת שבת בבית חב״ד (בהזמנה מראש)</span></div></div>
+        <div class="tl-row"><div class="tl-d">15:00</div><div class="tl-t">מזכרות בסמטת Pandrossou שבפלאקה, ומונית חזרה למנוחה</div></div>
+        <div class="tl-row"><div class="tl-d">18:00</div><div class="tl-t">אופציונלי: כפר חג המולד המואר בפדיון טו ארֵאוס, תחנה אחת במטרו</div></div>
+        <div class="tl-row"><div class="tl-d">20:30</div><div class="tl-t">ערב עם מוזיקה יוונית חיה ב־<b>Klimataria</b>, או ערב שקט ומפנק ב־<b>Aleria</b></div></div>
+      </div>
+    </div>
+
+    <div class="day">
+      <div class="day-h"><span class="d-badge">יום 4</span><b>ראשון <span class="ltr" dir="ltr">13.12</span></b><i>יום האאוטלט</i></div>
+      <div class="tl">
+        <div class="tl-row"><div class="tl-d">בוקר</div><div class="tl-t">בוקר חופשי ונינוח במלון</div></div>
+        <div class="tl-row"><div class="tl-d">11:00</div><div class="tl-t">נהג או מונית ל־<b>McArthurGlen Designer Outlet</b> (כ־<span class="ltr" dir="ltr">35–40</span> דקות): מעל 100 מותגים בהנחות של <span class="ltr" dir="ltr">30%–70%</span>. המתחם פתוח ושטוח, עם ספסלים ובתי קפה</div></div>
+        <div class="tl-row"><div class="tl-d">16:00</div><div class="tl-t">חזרה למלון, מנוחה ואריזה (להשאיר מקום במזוודה 😉)</div></div>
+        <div class="tl-row"><div class="tl-d">20:00</div><div class="tl-t">ארוחת פרידה עם נוף לאקרופוליס המוארת ב־<b>Sense</b> או ב־<b>Tudor Hall</b>, ועולים אליהן במעלית <span class="k">🟢 כשר: Gostijo</span></div></div>
+      </div>
+    </div>
+
+    <div class="day">
+      <div class="day-h"><span class="d-badge">יום 5</span><b>שני <span class="ltr" dir="ltr">14.12</span></b><i>טסות הביתה</i></div>
+      <div class="tl">
+        <div class="tl-row"><div class="tl-d">בוקר</div><div class="tl-t">ארוחת בוקר מוקדמת ואיסוף מהמלון לפי שעת ההעברה. מי שביקשה החזר מע״מ (Tax Free) עוברת במכס לפני הצ׳ק־אין</div></div>
+        <div class="tl-row"><div class="tl-d">11:10</div><div class="tl-t">המראה הביתה ✈️</div></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="card">
+    <h2 class="sec-title">איפה עושים קניות</h2>
+    <p class="sec-sub">ההמלצות שלנו, לפי סוג הקנייה</p>
+    <div class="shops">
+      <div><b>👗 רחוב ארמו</b>המדרחוב המרכזי, מסינטגמה ועד מונסטירקי: Zara, Mango, H&amp;M, Sephora ועוד. בחג הוא מקושט ומואר</div>
+      <div><b>🏬 כלבו Attica</b>ליד סינטגמה. כל המותגים, קוסמטיקה, הנעלה ואקססוריז תחת קורת גג אחת, עם בית קפה</div>
+      <div><b>💎 קולונאקי</b>מותגי יוקרה ברחוב Voukourestiou, ובוטיקים של מעצבים יווניים ברחובות Tsakalof ו־Skoufa</div>
+      <div><b>🏺 פלאקה ומונסטירקי</b>סנדלי עור בעבודת יד, תכשיטים, כלי עץ זית, סבונים ושמן זית</div>
+      <div><b>🧴 קוסמטיקה יוונית</b>Korres, Apivita ו־Frezyderm במחירים מצוינים, בבתי המרקחת וב־Hondos Center באומוניה, ממש ליד המלון</div>
+      <div><b>🍯 מתנות טעימות</b>השוק המרכזי ורחוב Evripidou: דבש, תבלינים, זיתים ופיסטוקים מאגינה. ב־Mastiha Shop תמצאו מתנות מסטיק עטופות יפה</div>
+      <div class="wide"><b>🏷️ McArthurGlen Designer Outlet</b>ההנחות הכי גדולות בעיר: <span class="ltr" dir="ltr">30%–70%</span> על מעל 100 מותגים. מומלץ ביום ראשון</div>
+    </div>
+    <div class="bag">💶 <b>החזר מע״מ (Tax Free):</b> כתיירות אתן זכאיות להחזר של המע״מ היווני (24%) על קנייה של יותר מ־50€ בקבלה אחת, בחנויות שמשתתפות בתוכנית. מבקשים בקופה טופס Tax Free, מציגים דרכון ומחתימים במכס בשדה לפני הצ׳ק־אין</div>
+  </section>
+
+  <section class="card">
+    <h2 class="sec-title">מסעדות כשרות 🟢</h2>
+    <p class="sec-sub">כל האפשרויות הכשרות נמצאות בבניין בית חב״ד, ברחוב Aisopou 10 בפסירי, כ־10 דקות מהמלון</p>
+    <div class="rest">
+      <div><b>Gostijo · בשרי</b><span class="tag">גלאט כשר מהדרין</span>מטבח ספרדי־יווני: מוסקה, סובלקי, פשטידת בשר ועוד. פתוח ראשון עד חמישי <span class="ltr" dir="ltr">13:30–21:30</span> (הזמנה אחרונה 21:00)</div>
+      <div><b>Parakalo · חלבי</b><span class="tag">גלאט כשר</span>קפה־ביסטרו ליד בית חב״ד: קפה ומאפים, ארוחות בוקר עשירות, פסטות ופיצות</div>
+      <div><b>ארוחות שבת · בית חב״ד</b><span class="tag">בהזמנה מראש בלבד</span>סעודת ליל שבת (11.12) וארוחת צהריים בשבת (12.12)</div>
+      <div><b>מכולת כשרה ומשלוחים</b><span class="tag">חב״ד אתונה</span>מכולת עם מוצרים כשרים וישראליים, ואפשרות להזמין ארוחות כשרות עד המלון</div>
+    </div>
+  </section>
+
+  <section class="card">
+    <h2 class="sec-title">מסעדות מומלצות</h2>
+    <p class="sec-sub">המקומות האהובים עלינו, לא כשרים</p>
+    <h3 class="sub">🌅 עם נוף לאקרופוליס</h3>
+    <ul class="dots-list">
+      <li><b>Tudor Hall</b> (סינטגמה): מטבח יווני עכשווי בקומה השביעית, עם מרפסת מול האקרופוליס</li>
+      <li><b>Sense</b> (מקריאני): תפריטי טעימות עם שקיעה מול האקרופוליס</li>
+      <li><b>Kuzina</b> (תיסיו): יווני מודרני עם גג ונוף</li>
+      <li><b>A for Athens</b> (מונסטירקי): בר גג לקוקטייל מול האקרופוליס המוארת</li>
+    </ul>
+    <h3 class="sub">🍷 שף ושמות חמים</h3>
+    <ul class="dots-list">
+      <li><b>Ateno</b> (מונסטירקי): מתכונים יווניים נוסטלגיים בגרסה מחודשת</li>
+      <li><b>Simul</b> / <b>Iodio</b> (קולונאקי): מנות שיתוף יצירתיות / מטבח ים מודרני</li>
+      <li><b>Aleria</b> (מטאקסורגיו, קרוב למלון): תפריטי טעימות בבית ניאו־קלאסי משוחזר</li>
+      <li><b>Makris</b> (תיסיו): כוכב מישלן ותפריט שמבוסס על הגינות של המסעדה</li>
+    </ul>
+    <h3 class="sub">🥙 יווני אמיתי ומתוקים</h3>
+    <ul class="dots-list">
+      <li><b>Ta Karamanlidika tou Fani</b> (ליד השוק): מעדנייה־טברנה עם מזטים</li>
+      <li><b>Klimataria</b> (פסירי): טברנה עם מוזיקה יוונית חיה</li>
+      <li><b>Kostas</b> (כיכר Agia Irini): הסובלקי המפורסם של העיר, בצהריים</li>
+      <li><b>Stani</b> (ליד המלון): חלבייה ותיקה עם יוגורט ודבש לארוחת בוקר</li>
+      <li><b>Lukumades</b> (רחוב Aiolou): לוקומדס, סופגניות יווניות עם דבש. מושלם לחנוכה 🕎</li>
+    </ul>
+    <p class="note">לארוחות הערב כדאי להזמין שולחן מראש, במיוחד בשישי ובשבת. אפשר לבקש שולחן בקומת הקרקע או ליד המעלית.</p>
+  </section>
+
+  <section class="card">
+    <h2 class="sec-title">טיפים לדרך</h2>
+    <ul class="dots-list">
+      <li><b>מזג אוויר:</b> <span class="ltr" dir="ltr">10–16 מעלות</span>, ולפעמים גשם. כדאי להביא מעיל קל, מטרייה ונעליים נוחות, כי השיש בפלאקה ובאקרופוליס מחליק כשרטוב</li>
+      <li><b>מוניות:</b> באפליקציות FreeNow או Uber, או שתבקשו מהקבלה במלון. נסיעה בתוך המרכז עולה בערך <span class="ltr" dir="ltr">5–10€</span></li>
+      <li><b>תשלום:</b> כרטיס אשראי מתקבל כמעט בכל מקום. כדאי שיהיה גם קצת מזומן לשוק. טיפ מקובל: <span class="ltr" dir="ltr">5%–10%</span></li>
+      <li><b>בערב:</b> מומלץ לחזור למלון במונית</li>
+    </ul>
+  </section>
+
+  <a class="cta" id="cta" target="_blank" rel="noopener" href="https://wa.me/972552991289?text=%D7%94%D7%99%D7%99%20Masia%20%F0%9F%91%8B%20%D7%99%D7%A9%20%D7%9C%D7%99%20%D7%A9%D7%90%D7%9C%D7%94%20%D7%A2%D7%9C%20%D7%94%D7%98%D7%99%D7%95%D7%9C%20%D7%91%D7%90%D7%AA%D7%95%D7%A0%D7%94"><svg viewBox="0 0 24 24" fill="#fff"><path d="M17.5 14.4c-.3-.1-1.8-.9-2-1-.3-.1-.5-.1-.7.1-.2.3-.8 1-.9 1.2-.2.2-.3.2-.6.1-.3-.1-1.3-.5-2.4-1.5-.9-.8-1.5-1.8-1.7-2.1-.2-.3 0-.5.1-.6l.4-.5c.2-.2.2-.3.3-.5.1-.2 0-.4 0-.5l-.9-2.2c-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.5s1.1 2.9 1.2 3.1c.1.2 2.1 3.2 5.1 4.5.7.3 1.3.5 1.7.6.7.2 1.4.2 1.9.1.6-.1 1.8-.7 2-1.4.2-.7.2-1.3.2-1.4-.1-.2-.3-.3-.6-.4zM12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2z"/></svg><span>שאלה בזמן הטיול? כתבו לנו</span></a>
+  <p class="phone">אנחנו זמינים בוואטסאפ · <span>+972552991289</span></p>
+  <p class="valid">נסיעה מהנה וחג שמח! 🎄🕎</p>
+</div>
+
+<footer>
+  <div class="brand">Masia Global Journeys · סוכנות נסיעות</div>
+  <p>ההמלצות נכונות לזמן הכתיבה. שעות הפתיחה עשויות להשתנות, ולכן כדאי לאשר מול המקום לפני ההגעה.</p>
+</footer>
+<div class="lb" id="lb"><button aria-label="סגור">✕</button><img alt=""></div>
+<script>
+const lb=document.getElementById("lb");
+document.addEventListener("click",e=>{const f=e.target.closest(".gal figure");if(f){lb.querySelector("img").src=f.querySelector("img").src;lb.classList.add("on")}else if(e.target.closest(".lb"))lb.classList.remove("on")});
+</script>
+</body>
+</html>
