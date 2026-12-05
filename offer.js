@@ -1,6 +1,6 @@
 /* Masia offer page add-ons:
    1) Accept / decline buttons that send the answer on WhatsApp (all pages).
-   2) Optional 1-hour expiry timer from the first time the customer opens the page
+   2) Optional expiry timer (default use: 480 min = 8 hours) from the first time the customer opens the page
       (only when the page sets Q.timerMin). Add ?agent=1 to the URL to preview without starting it. */
 (function () {
   if (typeof Q === "undefined" || typeof render !== "function") return;
@@ -79,7 +79,8 @@
   var end = start + mins * 60000;
 
   var valid = byId("valid");
-  if (valid) valid.textContent = "שעה אחת מרגע פתיחת ההצעה ⏳";
+  var hrs = mins / 60, dur = mins % 60 ? mins + " דקות" : (hrs === 1 ? "שעה אחת" : hrs === 2 ? "שעתיים" : hrs + " שעות");
+  if (valid) valid.textContent = dur + " מרגע פתיחת ההצעה ⏳";
 
   var bar = document.createElement("div"); bar.id = "mTimer";
   document.body.appendChild(bar); document.body.classList.add("mHasTimer");
@@ -90,7 +91,7 @@
     var t = "היי Masia 👋\nפתחתי את ההצעה אבל היא פגה ⌛\nאפשר מחיר מעודכן?\n" + Q.title + "\n" + url;
     var ov = document.createElement("div"); ov.id = "mExpired";
     ov.innerHTML = "<div class=\"box\"><div style=\"font-size:46px\">⌛</div><h3>ההצעה פגה</h3>" +
-      "<p>ההצעה הייתה בתוקף לשעה אחת בלבד מרגע הפתיחה.<br>מחירי הטיסות משתנים כל הזמן — כתבו לנו ונבדוק עבורכם מחיר עדכני ומקומות פנויים.</p>" +
+      "<p>ההצעה הייתה בתוקף ל" + dur + " בלבד מרגע הפתיחה.<br>מחירי הטיסות משתנים כל הזמן — כתבו לנו ונבדוק עבורכם מחיר עדכני ומקומות פנויים.</p>" +
       "<a target=\"_blank\" rel=\"noopener\" href=\"" + wa(t) + "\">" + waSvg + "<span>לבקשת מחיר מעודכן</span></a></div>";
     document.body.appendChild(ov);
     document.body.style.overflow = "hidden";
@@ -98,9 +99,10 @@
   function tick() {
     var left = end - Date.now();
     if (left <= 0) { if (isAgent) { bar.innerHTML = "👀 תצוגת סוכן · הטיימר לא רץ"; return; } expire(); return; }
-    var m = Math.floor(left / 60000), s = Math.floor(left % 60000 / 1000);
-    bar.classList.toggle("low", left < 10 * 60000);
-    bar.innerHTML = (isAgent ? "👀 תצוגת סוכן · " : "") + "⏳ ההצעה בתוקף עוד <b>" + (m < 10 ? "0" : "") + m + ":" + (s < 10 ? "0" : "") + s + "</b> דקות";
+    var h = Math.floor(left / 3600000), m = Math.floor(left % 3600000 / 60000), s = Math.floor(left % 60000 / 1000);
+    var two = function (n) { return (n < 10 ? "0" : "") + n; };
+    bar.classList.toggle("low", left < 30 * 60000);
+    bar.innerHTML = (isAgent ? "👀 תצוגת סוכן · " : "") + "⏳ ההצעה בתוקף עוד <b>" + (h ? h + ":" : "") + two(m) + ":" + two(s) + "</b>" + (h ? " שעות" : " דקות");
     setTimeout(tick, 1000);
   }
   tick();
