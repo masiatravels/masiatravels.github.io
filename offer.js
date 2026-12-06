@@ -4,6 +4,8 @@
       (only when the page sets Q.timerMin). Add ?agent=1 to the URL to preview without starting it. */
 (function () {
   if (typeof Q === "undefined" || typeof render !== "function") return;
+  var AR = (document.documentElement.lang || "").indexOf("ar") === 0;
+  var T = function (he, ar) { return AR ? ar : he; };
   var byId = function (id) { return document.getElementById(id); };
   var money = function (n) { return "₪" + Number(n).toLocaleString("en-US"); };
   var curSel = function () { try { return sel; } catch (e) { return 0; } };
@@ -33,23 +35,23 @@
 
   function optInfo() {
     var o = Q.options[curSel()] || Q.options[0];
-    return { o: o, total: o.pp * (o.pax || pax()), pl: o.paxl || paxl() };
+    return { o: o, total: o.total || o.pp * (o.pax || pax()), pl: o.paxl || paxl() };
   }
 
   /* ---------- 1) accept / decline ---------- */
   function decorate() {
     var i = optInfo();
-    var accept = "✅ היי Masia, אני מאשר/ת את ההצעה ורוצה להתקדם להזמנה!\n" + Q.title + "\n" + i.o.tag + "\n" + (pax() === 1 && !i.o.pax ? money(i.total) + " " + i.pl : money(i.o.pp) + " לנוסע/ת · " + money(i.total) + " " + i.pl) + "\n" + url;
+    var accept = T("✅ היי Masia, אני מאשר/ת את ההצעה ורוצה להתקדם להזמנה!\n", "✅ مرحباً Masia، أنا موافق/ة على العرض وبدي أكمّل الحجز!\n") + Q.title + "\n" + i.o.tag + "\n" + (i.o.detail ? i.o.detail + " · " + T("סה״כ ", "المجموع ") + money(i.o.total) : (pax() === 1 && !i.o.pax ? money(i.total) + " " + i.pl : money(i.o.pp) + T(" לנוסע/ת · ", " للشخص · ") + money(i.total) + " " + i.pl)) + "\n" + url;
     ["cta", "cta2"].forEach(function (id) {
       var a = byId(id); if (!a) return;
       a.href = wa(accept);
-      a.innerHTML = waSvg + "<span>✅ אישור ההצעה</span><span class=\"p\">" + money(i.total) + "</span>";
+      a.innerHTML = waSvg + "<span>" + T("✅ אישור ההצעה", "✅ موافق على العرض") + "</span><span class=\"p\">" + money(i.total) + "</span>";
     });
     var cta = byId("cta");
     if (cta && !byId("mDecline")) {
       var btn = document.createElement("button");
       btn.id = "mDecline"; btn.type = "button";
-      btn.textContent = "❌ ההצעה לא מתאימה לי";
+      btn.textContent = T("❌ ההצעה לא מתאימה לי", "❌ العرض مش مناسب إلي");
       var box = document.createElement("div"); box.id = "mReasons";
       cta.insertAdjacentElement("afterend", btn);
       btn.insertAdjacentElement("afterend", box);
@@ -57,9 +59,9 @@
     }
     var box2 = byId("mReasons");
     if (box2) {
-      var reasons = [["💰", "המחיר"], ["📅", "התאריכים"], ["🏨", "המלון"], ["✈️", "שעות הטיסה"], ["💬", "סיבה אחרת"]];
-      box2.innerHTML = "<p>מה לא מתאים? נשמח למצוא לכם משהו אחר 🙏</p>" + reasons.map(function (r) {
-        var t = "❌ היי Masia, ההצעה לא מתאימה לי.\nהסיבה: " + r[1] + "\n" + Q.title + "\n" + url;
+      var reasons = AR ? [["💰", "السعر"], ["📅", "التواريخ"], ["🏨", "الفندق"], ["✈️", "ساعات الطيران"], ["💬", "سبب تاني"]] : [["💰", "המחיר"], ["📅", "התאריכים"], ["🏨", "המלון"], ["✈️", "שעות הטיסה"], ["💬", "סיבה אחרת"]];
+      box2.innerHTML = "<p>" + T("מה לא מתאים? נשמח למצוא לכם משהו אחר 🙏", "شو مش مناسب؟ بنحب نلاقيلكم إشي تاني 🙏") + "</p>" + reasons.map(function (r) {
+        var t = T("❌ היי Masia, ההצעה לא מתאימה לי.\nהסיבה: ", "❌ مرحباً Masia، العرض مش مناسب إلي.\nالسبب: ") + r[1] + "\n" + Q.title + "\n" + url;
         return "<a target=\"_blank\" rel=\"noopener\" href=\"" + wa(t) + "\">" + r[0] + " " + r[1] + "</a>";
       }).join("");
     }
@@ -79,8 +81,8 @@
   var end = start + mins * 60000;
 
   var valid = byId("valid");
-  var hrs = mins / 60, dur = mins % 60 ? mins + " דקות" : (hrs === 1 ? "שעה אחת" : hrs === 2 ? "שעתיים" : hrs + " שעות");
-  if (valid) valid.textContent = dur + " מרגע פתיחת ההצעה ⏳";
+  var hrs = mins / 60, dur = AR ? (mins % 60 ? mins + " دقيقة" : (hrs === 1 ? "ساعة وحدة" : hrs === 2 ? "ساعتين" : hrs + " ساعات")) : (mins % 60 ? mins + " דקות" : (hrs === 1 ? "שעה אחת" : hrs === 2 ? "שעתיים" : hrs + " שעות"));
+  if (valid) valid.textContent = dur + T(" מרגע פתיחת ההצעה ⏳", " من لحظة فتح العرض ⏳");
 
   var bar = document.createElement("div"); bar.id = "mTimer";
   document.body.appendChild(bar); document.body.classList.add("mHasTimer");
@@ -88,11 +90,11 @@
   function expire() {
     bar.remove(); document.body.classList.remove("mHasTimer");
     if (byId("mExpired")) return;
-    var t = "היי Masia 👋\nפתחתי את ההצעה אבל היא פגה ⌛\nאפשר מחיר מעודכן?\n" + Q.title + "\n" + url;
+    var t = T("היי Masia 👋\nפתחתי את ההצעה אבל היא פגה ⌛\nאפשר מחיר מעודכן?\n", "مرحباً Masia 👋\nفتحت العرض بس خلص وقته ⌛\nممكن سعر محدّث؟\n") + Q.title + "\n" + url;
     var ov = document.createElement("div"); ov.id = "mExpired";
     ov.innerHTML = "<div class=\"box\"><div style=\"font-size:46px\">⌛</div><h3>ההצעה פגה</h3>" +
       "<p>ההצעה הייתה בתוקף ל" + dur + " בלבד מרגע הפתיחה.<br>מחירי הטיסות משתנים כל הזמן — כתבו לנו ונבדוק עבורכם מחיר עדכני ומקומות פנויים.</p>" +
-      "<a target=\"_blank\" rel=\"noopener\" href=\"" + wa(t) + "\">" + waSvg + "<span>לבקשת מחיר מעודכן</span></a></div>";
+      "<a target=\"_blank\" rel=\"noopener\" href=\"" + wa(t) + "\">" + waSvg + "<span>" + T("לבקשת מחיר מעודכן", "اطلب سعر محدّث") + "</span></a></div>";
     document.body.appendChild(ov);
     document.body.style.overflow = "hidden";
   }
@@ -102,7 +104,7 @@
     var h = Math.floor(left / 3600000), m = Math.floor(left % 3600000 / 60000), s = Math.floor(left % 60000 / 1000);
     var two = function (n) { return (n < 10 ? "0" : "") + n; };
     bar.classList.toggle("low", left < 30 * 60000);
-    bar.innerHTML = (isAgent ? "👀 תצוגת סוכן · " : "") + "⏳ ההצעה בתוקף עוד <b>" + (h ? h + ":" : "") + two(m) + ":" + two(s) + "</b>" + (h ? " שעות" : " דקות");
+    bar.innerHTML = (isAgent ? "👀 " + T("תצוגת סוכן", "عرض الوكيل") + " · " : "") + "⏳ " + T("ההצעה בתוקף עוד", "العرض ساري كمان") + " <b>" + (h ? h + ":" : "") + two(m) + ":" + two(s) + "</b>" + (h ? T(" שעות", " ساعات") : T(" דקות", " دقيقة"));
     setTimeout(tick, 1000);
   }
   tick();
