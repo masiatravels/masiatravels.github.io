@@ -33,13 +33,13 @@
 
   function optInfo() {
     var o = Q.options[curSel()] || Q.options[0];
-    return { o: o, total: o.pp * pax() };
+    return { o: o, total: o.pp * (o.pax || pax()), pl: o.paxl || paxl() };
   }
 
   /* ---------- 1) accept / decline ---------- */
   function decorate() {
     var i = optInfo();
-    var accept = "✅ היי Masia, אני מאשר/ת את ההצעה ורוצה להתקדם להזמנה!\n" + Q.title + "\n" + i.o.tag + "\n" + money(i.o.pp) + " לאדם · " + money(i.total) + " " + paxl() + "\n" + url;
+    var accept = "✅ היי Masia, אני מאשר/ת את ההצעה ורוצה להתקדם להזמנה!\n" + Q.title + "\n" + i.o.tag + "\n" + money(i.o.pp) + " לנוסע/ת · " + money(i.total) + " " + i.pl + "\n" + url;
     ["cta", "cta2"].forEach(function (id) {
       var a = byId(id); if (!a) return;
       a.href = wa(accept);
