@@ -39,7 +39,7 @@
   /* ---------- 1) accept / decline ---------- */
   function decorate() {
     var i = optInfo();
-    var accept = "✅ היי Masia, אני מאשר/ת את ההצעה ורוצה להתקדם להזמנה!\n" + Q.title + "\n" + i.o.tag + "\n" + money(i.o.pp) + " לנוסע/ת · " + money(i.total) + " " + i.pl + "\n" + url;
+    var accept = "✅ היי Masia, אני מאשר/ת את ההצעה ורוצה להתקדם להזמנה!\n" + Q.title + "\n" + i.o.tag + "\n" + (pax() === 1 && !i.o.pax ? money(i.total) + " " + i.pl : money(i.o.pp) + " לנוסע/ת · " + money(i.total) + " " + i.pl) + "\n" + url;
     ["cta", "cta2"].forEach(function (id) {
       var a = byId(id); if (!a) return;
       a.href = wa(accept);
