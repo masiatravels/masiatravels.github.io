@@ -289,7 +289,7 @@ const esc = s => esc0(s).replace(/\d[\d.:]*\s*[–-]\s*\d[\d.:]*/g, m => `<span 
 let sel = 0;
 const PAX = Q.pax || 2, PAXL = PAX===2 ? "לזוג" : "ל־" + PAX + " נוסעים";
 
-if (Q.hero) $("heroImg").src = "img/" + Q.hero; else document.querySelector(".hero").classList.add("nophoto");
+if (Q.hero) $("heroImg").src = Q.hero; else document.querySelector(".hero").classList.add("nophoto");
 $("title").textContent = Q.title;
 $("chips").innerHTML = Q.chips.map(c => `<span class="chip">${esc(c)}</span>`).join("");
 $("optsTitle").textContent = Q.optionsTitle;
@@ -319,7 +319,7 @@ $("hotels").innerHTML = Q.hotels.map(h => `
     <h2 class="sec-title">${esc(h.place)}</h2>
     <div class="h-meta">${h.stars?`<span class="stars">${"★".repeat(h.stars)}</span><span>${h.stars} כוכבים · ${esc(h.where)}</span>`:`<span>${esc(h.where)}</span>`}<span>${h.nights} לילות · ${esc(h.dates)}</span></div>
     ${h.score?`<div class="rating"><div class="score">${esc(h.score)}</div><div><b>${esc(h.scoreWord)}${Q.demoRatings?" <small style=\"color:var(--accent)\">(דירוג לדוגמה)</small>":""}</b><span>על סמך ${esc(h.reviews)} חוות דעת של אורחים</span></div></div>`:""}
-    ${h.photos.length?`<div class="gal">${h.photos.map(p => `<figure><img loading="lazy" src="img/${p[0]}" alt="${esc0(p[1])}"><figcaption>${esc(p[1])}</figcaption></figure>`).join("")}</div>`:""}
+    ${h.photos.length?`<div class="gal">${h.photos.map(p => `<figure><img loading="lazy" src="${p[0]}" alt="${esc0(p[1])}"><figcaption>${esc(p[1])}</figcaption></figure>`).join("")}</div>`:""}
     ${h.photos.length>1?`<div class="dots">${h.photos.map(()=>"<i></i>").join("")}</div>`:""}
     ${h.room?`<div class="info-box">${h.room}</div>`:""}
     ${h.about?`<div class="info-box about">${h.about}</div>`:""}
