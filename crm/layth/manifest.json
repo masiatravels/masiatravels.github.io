@@ -1,1 +1,1 @@
-{"name": "ليث", "short_name": "ليث", "lang": "ar", "dir": "rtl", "start_url": "./", "scope": "./", "display": "standalone", "background_color": "#010824", "theme_color": "#010824", "icons": [{"src": "icon.png", "sizes": "512x512", "type": "image/png"}]}
+{"name": "كلاود", "short_name": "كلاود", "lang": "ar", "dir": "rtl", "start_url": "./", "scope": "./", "display": "standalone", "background_color": "#010824", "theme_color": "#010824", "icons": [{"src": "icon.png", "sizes": "512x512", "type": "image/png"}]}
