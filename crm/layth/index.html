@@ -64,7 +64,7 @@ const open=async()=>{wake();let s;try{s=await navigator.mediaDevices.getUserMedi
 const close=()=>{on=false;mic?.stop();mic=null;try{lock?.release()}catch{}lock=null;lv=0;idle()},reopen=async()=>{mic?.stop();mic=null;on=false;await open()};
 document.addEventListener('visibilitychange',()=>{if(document.hidden||!on)return;wake();if(!mic||mic.s.getTracks()[0].readyState!='live')reopen();else navigator.wakeLock?.request('screen').then(l=>lock=l).catch(()=>{})});
 // the live talk: ears, head and voice run together on ElevenLabs, so the answer comes in about a second and the computer may be off
-let tk=null,tb=0,pcOn=false,lt=0;
+let tk=null,tb=0,pcOn=false,lt=0;setTimeout(()=>import('./talk.js').catch(()=>{}),600);
 const live=async first=>{if(tb||tk)return;tb=1;wake();if(on)close();stat('th','بفتح الخط…');try{const[m,c]=await Promise.all([import('./talk.js'),R('layth_talk',{p_token:tok})]);if(!c.ok)throw 0;
  tk=await m.Conversation.startSession({agentId:c.agent,connectionType:'websocket',dynamicVariables:{live:c.live,now:c.now},
   clientTools:{to_computer:async({request})=>{try{const x=await R('layth_talk',{p_token:tok});if(!x.pc)return 'الكمبيوتر مطفي أو مش واصل، الطلب ما وصل';await R('layth_send',{p_token:tok,p_kind:'text',p_body:String(request).slice(0,900)});return 'الطلب وصل للكمبيوتر، والنتيجة بتطلع على شاشة التلفون'}catch{return 'ما في اتصال، الطلب ما وصل'}}},
