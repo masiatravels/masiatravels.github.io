@@ -65,10 +65,13 @@ const close=()=>{on=false;mic?.stop();mic=null;try{lock?.release()}catch{}lock=n
 document.addEventListener('visibilitychange',()=>{if(document.hidden||!on)return;wake();if(!mic||mic.s.getTracks()[0].readyState!='live')reopen();else navigator.wakeLock?.request('screen').then(l=>lock=l).catch(()=>{})});
 // the live talk: ears, head and voice run together on ElevenLabs, so the answer comes in about a second and the computer may be off
 let tk=null,tb=0,pcOn=false,lt=0;setTimeout(()=>import('./talk.js').catch(()=>{}),600);
-const live=async first=>{if(tb||tk)return;tb=1;wake();if(on)close();stat('th','بفتح الخط…');try{const[m,c,ln]=await Promise.all([import('./talk.js'),R('layth_talk',{p_token:tok}),R('layth_notes',{p_token:tok}).catch(()=>'')]);if(!c.ok)throw 0;
+// his own correction is kept word for word, next to what he had asked, so the same mistake does not come back; it costs no waiting time
+let hq='',ha='';const FIX=/(قصدي|مش هيك|مش هاد|مش عن هاد|غلط|ما فهمت|مفهمتش|فهمتني غلط|قلتلك|قلت لك|حكيتلك|حكيت لك|لما (أ|ا)س(أ|ا)لك|لما احكيلك|لما أحكيلك|من اليوم|بدون حكي|كل مرة|كل مره|لا تعيد|تعيدش|تحكيش)/;
+const heard=(m,me)=>{m=String(m).replace(/\s+/g,' ').trim();if(!me){ha=m;return}if(hq&&FIX.test(m))R('layth_learn',{p_token:tok,p_note:`سأل «${hq.slice(0,50)}»، جاوبته «${ha.slice(0,45)}»، فصلّحني: «${m.slice(0,95)}»`}).catch(()=>{});else hq=m};
+const live=async first=>{hq=ha='';if(tb||tk)return;tb=1;wake();if(on)close();stat('th','بفتح الخط…');try{const[m,c,ln]=await Promise.all([import('./talk.js'),R('layth_talk',{p_token:tok}),R('layth_notes',{p_token:tok}).catch(()=>'')]);if(!c.ok)throw 0;
  tk=await m.Conversation.startSession({agentId:c.agent,connectionType:'websocket',dynamicVariables:{live:c.live,now:c.now,learned:ln||'لسا ما في'},
-  clientTools:{learn:async({note})=>{try{await R('layth_learn',{p_token:tok,p_note:String(note||'')})}catch{}return 'تمام'},to_computer:async({request})=>{try{const x=await R('layth_talk',{p_token:tok});if(!x.pc)return 'الكمبيوتر مطفي أو مش واصل، الطلب ما وصل';await R('layth_send',{p_token:tok,p_kind:'text',p_body:String(request).slice(0,900)});return 'الطلب وصل للكمبيوتر، والنتيجة بتطلع على شاشة التلفون'}catch{return 'ما في اتصال، الطلب ما وصل'}}},
-  onMessage:x=>{if(x.message)say(x.message.replace(/\[[a-zA-Z ]{2,20}\]\s*/g,''),x.source=='user')},
+  clientTools:{to_computer:async({request})=>{try{const x=await R('layth_talk',{p_token:tok});if(!x.pc)return 'الكمبيوتر مطفي أو مش واصل، الطلب ما وصل';await R('layth_send',{p_token:tok,p_kind:'text',p_body:String(request).slice(0,900)});return 'الطلب وصل للكمبيوتر، والنتيجة بتطلع على شاشة التلفون'}catch{return 'ما في اتصال، الطلب ما وصل'}}},
+  onMessage:x=>{if(x.message)heard(x.message,x.source=='user');if(x.message)say(x.message.replace(/\[[a-zA-Z ]{2,20}\]\s*/g,''),x.source=='user')},
   onModeChange:x=>{if(tk||tb)x.mode=='speaking'?stat('sp','احكي إذا بدك تقاطعني'):stat('li','سامعك. احكي')},
   onDisconnect:()=>{tk=null;clearInterval(lt);lv=0;st='idle';stat('idle','اكبس واحكي')},onError:()=>{}});
  lt=setInterval(()=>{try{lv=Math.min(1,(st=='sp'?tk.getOutputVolume():tk.getInputVolume())*2.2)}catch{}},60);try{lock=await navigator.wakeLock.request('screen')}catch{}
