@@ -1,0 +1,15 @@
+<!doctype html><html lang="ar" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="robots" content="noindex"><meta name="theme-color" content="#010824"><title>كلاود بالسيارة</title><style>
+*{box-sizing:border-box;margin:0}body{background:#04122e;color:#fff;font:18px/1.6 -apple-system,"Segoe UI",sans-serif;padding:calc(env(safe-area-inset-top) + 14px) 18px 40px;max-width:560px;margin:auto}a{color:#bfe6ff}h1{font-size:27px;margin:14px 0 4px}p{color:#cfe4f7}ol{padding:0;list-style:none;margin-top:18px}li{border-top:1px solid #48c8f533;padding:16px 0}li b{display:block;font-size:19px;color:#fff}button{font:600 18px/1 inherit;font-family:inherit;width:100%;min-height:54px;border:0;border-radius:10px;background:#fff;color:#04157a;margin-top:12px}button.s{background:none;border:1px solid #7fe0ff;color:#fff}button:disabled{opacity:.5}[role=status]{min-height:28px;margin-top:10px;color:#ffc861}code{direction:ltr;unicode-bidi:isolate;color:#bfe6ff}
+</style></head><body><a href="./">رجوع</a><h1>كلاود بالسيارة</h1><p>أول ما يشبك CarPlay، كلاود بيرن عليك وبحكيلك مين مستني جواب. بين 07:00 و23:00، مرة كل 25 دقيقة بالكثير، و6 باليوم.</p>
+<ol><li><b>1. انسخ العنوان</b>هاد العنوان بيقدر يعمل إشي واحد: يرن على رقمك إنت. ما تبعته لحدا.<button id="g">انسخ العنوان</button><div role="status" id="m"></div></li>
+<li><b>2. افتح تطبيق Shortcuts</b>من تحت Automation، بعدها + وبعدها CarPlay.</li>
+<li><b>3. اختار Connects و Run Immediately</b>وبعدها Next. هيك بيشتغل لحاله بدون ما يسألك.</li>
+<li><b>4. New Blank Automation</b>ابحث عن Get Contents of URL، الصق العنوان بخانة URL، وبعدها Done.</li>
+<li><b>5. جرّب</b>نفس الإشارة اللي بتطلع من السيارة.<button id="t" class="s" disabled>جرّب الرنة</button><div role="status" id="r"></div></li></ol>
+<script>
+const B='https://yjraxxxnbtduwjchxuoj.supabase.co/',A='sb_publishable_Z5-dFmB3SITu4zJqUsGqmg_XSuCKXld',$=i=>document.getElementById(i);let u='',tok='';try{tok=localStorage.getItem('layth')||''}catch{}
+const copy=async()=>{try{await navigator.clipboard.writeText(u);$('m').textContent='انتسخ. روح على Shortcuts.'}catch{$('m').textContent='اكبس كمان مرة عشان ينتسخ.'}};
+$('g').onclick=async()=>{if(u)return copy();if(!tok){$('m').textContent='هالتلفون مش مربوط بكلاود. ارجع لصفحة كلاود واربطه أول.';return}
+ $('m').textContent='ثانية…';try{const r=await fetch(B+'rest/v1/rpc/layth_car',{method:'POST',headers:{apikey:A,'Content-Type':'application/json'},body:JSON.stringify({p_token:tok})});const k=await r.json();if(!r.ok||!k)throw 0;u=B+'functions/v1/car-ring?k='+k;$('t').disabled=false;$('g').textContent='انسخ العنوان';await copy()}catch{$('m').textContent='ما زبط. تأكد إنه التلفون مربوط بصفحة كلاود وجرّب كمان مرة.'}};
+$('t').onclick=()=>{$('r').textContent='إذا كلشي جاهز، بيرن خلال ربع دقيقة.';window.open(u,'_blank')};
+</script></body></html>
